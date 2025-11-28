@@ -1,0 +1,588 @@
+openapi: 3.0.3
+info:
+  title: AI Timesheet Compliance Checker API
+  version: 1.1.0
+  description: |
+    A FastAPI-based inference service that analyzes work activity descriptions for compliance
+    using a hybrid BERT + LLM approach. The system classifies activities as accepted or rejected
+    based on predefined rules and can process both single descriptions and batches.
+  contact:
+    name: Bosenet AI Team
+    email: velazquez.jfp@gmail.com
+
+servers:
+  - url: http://localhost:8000
+    description: Local development server
+  - url: https://tscheckerservices.bosenet.com
+    description: Production server (India Server 1.0)
+
+tags:
+  - name: Inference
+    description: Work activity compliance analysis endpoints
+  - name: Monitoring
+    description: Health check and monitoring endpoints
+  - name: Statistics
+    description: Statistics and analytics endpoints
+  - name: Export
+    description: Data export endpoints for training and analysis
+  - name: Admin
+    description: Administrative endpoints for database management and maintenance
+
+paths:
+  /predict:
+    post:
+      summary: Analyze work activity description for compliance
+      description: |
+        Processes either a single sentence or a batch of sentences to determine compliance.
+        Supports two processing modes:
+        - **BERT Mode (Fast)**: Quick classification with confidence score
+        - **LLM Mode (Slow)**: In-depth analysis using Google Gemini when BERT is uncertain
+      operationId: predictCompliance
+      tags:
+        - Inference
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              oneOf:
+                - $ref: '#/components/schemas/SingleSentenceRequest'
+                - $ref: '#/components/schemas/BatchSentencesRequest'
+            examples:
+              singleSentenceDefault:
+                summary: Single sentence with LLM enabled
+                value:
+                  sentence: "Worked on project documentation for 2 hours"
+              singleSentenceLLMDisabled:
+                summary: Single sentence with LLM disabled
+                value:
+                  sentence: "Attended a team meeting discussing project strategy"
+                  llm: false
+              batchSentences:
+                summary: Batch processing
+                value:
+                  sentences:
+                    - "Prepared monthly financial report"
+                    - "Conducted client meeting and discussed project scope"
+                    - "Code review for authentication module"
+                  llm: true
+      responses:
+        '200':
+          description: Successful analysis of work activity description
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - $ref: '#/components/schemas/SingleSentenceResponse'
+                  - $ref: '#/components/schemas/BatchSentencesResponse'
+              examples:
+                bertAccepted:
+                  summary: BERT Mode - Accepted
+                  value:
+                    answer: "accepted"
+                    reason: ""
+                    mode: "BERT"
+                    score: 0.95
+                bertRejected:
+                  summary: BERT Mode - Rejected
+                  value:
+                    answer: "rejected"
+                    reason: "Administrative activity not related to technical work"
+                    mode: "BERT"
+                    score: 0.65
+                llmResponse:
+                  summary: LLM Mode - Response
+                  value:
+                    answer: "rejected"
+                    reason: "Bei der Verarbeitung dieser Aktivität ist ein Fehler aufgetreten"
+                    mode: "LLM"
+                batchResponse:
+                  summary: Batch Response
+                  value:
+                    - answer: "accepted"
+                      reason: ""
+                      mode: "BERT"
+                      score: 0.92
+                    - answer: "rejected"
+                      reason: "Potential compliance issue detected"
+                      mode: "LLM"
+        '400':
+          description: Bad request - Invalid input
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                detail: "Empty sentences list not allowed"
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                detail: "An unexpected error occurred during processing"
+      x-source-file: main.py:50-119
+
+  /health:
+    get:
+      summary: Health check endpoint
+      description: |
+        Returns the health status of the API including database connectivity and model status.
+        Used for monitoring and Docker health checks.
+      operationId: healthCheck
+      tags:
+        - Monitoring
+      responses:
+        '200':
+          description: Service is healthy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+              example:
+                status: "healthy"
+                database: "connected"
+                model: "loaded"
+                timestamp: "2025-10-01T14:30:00.123456"
+        '500':
+          description: Service is unhealthy
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/HealthResponse'
+              example:
+                status: "unhealthy"
+                database: "error: connection failed"
+                model: "loaded"
+                timestamp: "2025-10-01T14:30:00.123456"
+      x-source-file: main.py:329-344
+
+  /stats/recent:
+    get:
+      summary: Get recent inference results
+      description: |
+        Retrieves recent inference results for monitoring purposes.
+        Returns a list of recent classifications with their metadata.
+      operationId: getRecentStats
+      tags:
+        - Statistics
+      parameters:
+        - name: limit
+          in: query
+          description: Maximum number of results to return
+          required: false
+          schema:
+            type: integer
+            default: 100
+            minimum: 1
+            maximum: 1000
+      responses:
+        '200':
+          description: Recent inference results retrieved successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/RecentStatsResponse'
+        '500':
+          description: Database error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+      x-source-file: main.py:279-286
+
+  /stats/daily:
+    get:
+      summary: Get daily statistics
+      description: |
+        Returns aggregated daily statistics for the specified number of days,
+        including acceptance rates, mode usage, and performance metrics.
+      operationId: getDailyStats
+      tags:
+        - Statistics
+      parameters:
+        - name: days
+          in: query
+          description: Number of days to retrieve statistics for
+          required: false
+          schema:
+            type: integer
+            default: 30
+            minimum: 1
+            maximum: 365
+      responses:
+        '200':
+          description: Daily statistics retrieved successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/DailyStatsResponse'
+        '500':
+          description: Database error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+      x-source-file: main.py:288-295
+
+  /stats/performance:
+    get:
+      summary: Get model performance statistics
+      description: |
+        Returns model performance metrics including accuracy statistics broken down
+        by mode (BERT vs LLM) and answer type (accepted vs rejected).
+      operationId: getPerformanceStats
+      tags:
+        - Statistics
+      responses:
+        '200':
+          description: Performance statistics retrieved successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/PerformanceStatsResponse'
+        '500':
+          description: Database error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+      x-source-file: main.py:297-304
+
+  /export/training-data:
+    post:
+      summary: Export training data
+      description: |
+        Exports inference data to JSON format for model training and fine-tuning purposes.
+        Supports filtering by date range and answer type.
+      operationId: exportTrainingData
+      tags:
+        - Export
+      parameters:
+        - name: start_date
+          in: query
+          description: Start date for export filter (YYYY-MM-DD)
+          required: false
+          schema:
+            type: string
+            format: date
+        - name: end_date
+          in: query
+          description: End date for export filter (YYYY-MM-DD)
+          required: false
+          schema:
+            type: string
+            format: date
+        - name: answer_filter
+          in: query
+          description: Filter by answer type
+          required: false
+          schema:
+            type: string
+            enum: [accepted, rejected]
+        - name: filename
+          in: query
+          description: Output filename
+          required: false
+          schema:
+            type: string
+            default: training_export.json
+      responses:
+        '200':
+          description: Training data exported successfully
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ExportResponse'
+        '500':
+          description: Export error
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+      x-source-file: main.py:306-327
+
+  /admin/reset-database:
+    post:
+      summary: Reset database by deleting all inference records
+      description: |
+        Permanently deletes all records from the inference_results table. This is a destructive
+        administrative operation that requires a safety code for authorization.
+        WARNING: This action is irreversible and will delete all inference history, statistics,
+        and training data.
+      operationId: resetDatabase
+      tags:
+        - Admin
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ResetDatabaseRequest'
+            example:
+              safety_code: "270195"
+      responses:
+        '200':
+          description: Database reset successful
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ResetDatabaseResponse'
+              example:
+                message: "Database reset successful"
+                deleted_records: 1523
+        '403':
+          description: Forbidden - Invalid or missing safety code
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                detail: "Invalid or missing safety code"
+        '405':
+          description: Method Not Allowed - Only POST is supported
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                detail: "Method Not Allowed"
+        '500':
+          description: Internal server error - Database operation failed
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/ErrorResponse'
+              example:
+                detail: "Database error: unable to delete records"
+      x-source-file: main.py:346-369
+
+components:
+  schemas:
+    SingleSentenceRequest:
+      type: object
+      required:
+        - sentence
+      properties:
+        sentence:
+          type: string
+          description: Work activity description to analyze
+          minLength: 1
+          example: "Worked on project documentation for 2 hours"
+        llm:
+          type: boolean
+          description: Enable/disable Language Model processing for uncertain cases
+          default: true
+
+    BatchSentencesRequest:
+      type: object
+      required:
+        - sentences
+      properties:
+        sentences:
+          type: array
+          items:
+            type: string
+          description: List of work activity descriptions to analyze
+          minItems: 1
+          example:
+            - "Prepared monthly financial report"
+            - "Conducted client meeting"
+        llm:
+          type: boolean
+          description: Enable/disable Language Model processing for the batch
+          default: true
+
+    SingleSentenceResponse:
+      type: object
+      required:
+        - answer
+        - mode
+      properties:
+        answer:
+          type: string
+          enum: [accepted, rejected]
+          description: Compliance determination
+        reason:
+          type: string
+          description: Detailed explanation for rejection (empty if accepted)
+        mode:
+          type: string
+          enum: [BERT, LLM]
+          description: Processing mode used for analysis
+        score:
+          type: number
+          format: float
+          minimum: 0
+          maximum: 1
+          description: Confidence score (only present in BERT mode)
+
+    BatchSentencesResponse:
+      type: array
+      items:
+        $ref: '#/components/schemas/SingleSentenceResponse'
+      description: Array of analysis results corresponding to input sentences
+
+    HealthResponse:
+      type: object
+      properties:
+        status:
+          type: string
+          enum: [healthy, unhealthy]
+          description: Overall service health status
+        database:
+          type: string
+          description: Database connection status
+        model:
+          type: string
+          description: Model loading status
+        timestamp:
+          type: string
+          format: date-time
+          description: ISO 8601 timestamp of the health check
+
+    RecentStatsResponse:
+      type: object
+      properties:
+        results:
+          type: array
+          items:
+            type: object
+            properties:
+              id:
+                type: integer
+              timestamp:
+                type: string
+                format: date-time
+              sentence:
+                type: string
+              answer:
+                type: string
+                enum: [accepted, rejected]
+              reason:
+                type: string
+              mode:
+                type: string
+                enum: [BERT, LLM]
+              score:
+                type: number
+                format: float
+              batch_id:
+                type: string
+              entropy_value:
+                type: number
+              name_detected:
+                type: boolean
+              detected_name:
+                type: string
+              deep_thinking:
+                type: boolean
+              processing_time_ms:
+                type: integer
+              language:
+                type: string
+        count:
+          type: integer
+          description: Number of results returned
+
+    DailyStatsResponse:
+      type: object
+      properties:
+        daily_stats:
+          type: array
+          items:
+            type: object
+            properties:
+              date:
+                type: string
+                format: date
+              total_inferences:
+                type: integer
+              accepted_count:
+                type: integer
+              rejected_count:
+                type: integer
+              bert_count:
+                type: integer
+              llm_count:
+                type: integer
+              avg_score:
+                type: number
+                format: float
+              avg_processing_time_ms:
+                type: number
+                format: float
+
+    PerformanceStatsResponse:
+      type: object
+      properties:
+        performance:
+          type: array
+          items:
+            type: object
+            properties:
+              mode:
+                type: string
+                enum: [BERT, LLM]
+              answer:
+                type: string
+                enum: [accepted, rejected]
+              count:
+                type: integer
+              avg_score:
+                type: number
+                format: float
+              min_score:
+                type: number
+                format: float
+              max_score:
+                type: number
+                format: float
+              avg_processing_time_ms:
+                type: number
+                format: float
+
+    ExportResponse:
+      type: object
+      properties:
+        message:
+          type: string
+        filepath:
+          type: string
+        filters:
+          type: object
+          properties:
+            start_date:
+              type: string
+            end_date:
+              type: string
+            answer_filter:
+              type: string
+
+    ErrorResponse:
+      type: object
+      properties:
+        detail:
+          type: string
+          description: Error message
+
+    ResetDatabaseRequest:
+      type: object
+      required:
+        - safety_code
+      properties:
+        safety_code:
+          type: string
+          description: Security validation code required to authorize database reset. Must be exactly '270195'.
+          example: "270195"
+
+    ResetDatabaseResponse:
+      type: object
+      properties:
+        message:
+          type: string
+          description: Confirmation message indicating successful reset
+        deleted_records:
+          type: integer
+          description: Number of records deleted from the inference_results table

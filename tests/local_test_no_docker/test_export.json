@@ -1,0 +1,34 @@
+[
+  {
+    "sentence": "Test sentence for database logging",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.95,
+    "timestamp": "2025-08-07 12:20:51",
+    "reason": ""
+  },
+  {
+    "sentence": "First batch sentence",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.89,
+    "timestamp": "2025-08-07 12:20:51",
+    "reason": ""
+  },
+  {
+    "sentence": "Second batch sentence with name John",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.92,
+    "timestamp": "2025-08-07 12:20:51",
+    "reason": "Name detected: John"
+  },
+  {
+    "sentence": "Third sentence requiring deep thinking",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": 0.65,
+    "timestamp": "2025-08-07 12:20:51",
+    "reason": "Uncertain classification, needs review"
+  }
+]

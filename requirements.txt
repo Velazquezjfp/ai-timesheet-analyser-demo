@@ -1,0 +1,15 @@
+fastapi==0.115.12
+uvicorn==0.34.0
+torch==2.6.0
+transformers==4.49.0
+spacy==3.8.4
+nltk==3.9.1
+numpy==2.2.4
+python-dotenv==1.0.1
+langdetect
+google-generativeai
+huggingface-hub==0.29.3
+jsonpatch==1.33
+jsonpointer==3.0
+requests==2.32.3
+requests-toolbelt==1.0.0

@@ -1,0 +1,120 @@
+{
+  "entities": [
+    {
+      "name": "main.py",
+      "entityType": "API Module",
+      "observations": [
+        "Main FastAPI application entry point",
+        "Handles inference endpoints for AI timesheet compliance checking",
+        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/main.py",
+        "Imports: FastAPI, torch, transformers, spacy, langdetect, prompt_expert, nlp_explain, db_manager",
+        "Loads BERT model for text classification",
+        "Manages both single and batch sentence processing",
+        "Implements entropy-based uncertainty detection",
+        "Integrates with LLM (Gemini) for uncertain cases"
+      ]
+    },
+    {
+      "name": "FastAPI Application",
+      "entityType": "Framework",
+      "observations": [
+        "Web framework for building APIs",
+        "Handles HTTP requests and responses",
+        "Provides automatic API documentation",
+        "Manages routing for endpoints"
+      ]
+    },
+    {
+      "name": "/predict Endpoint",
+      "entityType": "API Endpoint",
+      "observations": [
+        "POST endpoint for activity classification",
+        "Accepts single sentence or batch of sentences",
+        "Returns classification (accepted/rejected) with reasoning",
+        "Supports LLM enable/disable flag",
+        "Logs results to database"
+      ]
+    },
+    {
+      "name": "/health Endpoint",
+      "entityType": "API Endpoint",
+      "observations": [
+        "GET endpoint for health checking",
+        "Returns API and database status",
+        "Used for Docker health checks",
+        "Returns timestamp and model status"
+      ]
+    },
+    {
+      "name": "/stats/recent Endpoint",
+      "entityType": "API Endpoint",
+      "observations": [
+        "GET endpoint for recent inference results",
+        "Accepts limit parameter",
+        "Returns recent classification results",
+        "Used for monitoring and analytics"
+      ]
+    },
+    {
+      "name": "/stats/daily Endpoint",
+      "entityType": "API Endpoint",
+      "observations": [
+        "GET endpoint for daily statistics",
+        "Accepts days parameter",
+        "Returns aggregated daily stats",
+        "Shows trends over time"
+      ]
+    },
+    {
+      "name": "/stats/performance Endpoint",
+      "entityType": "API Endpoint",
+      "observations": [
+        "GET endpoint for model performance metrics",
+        "Returns accuracy and performance data",
+        "Used for model evaluation"
+      ]
+    },
+    {
+      "name": "/export/training-data Endpoint",
+      "entityType": "API Endpoint",
+      "observations": [
+        "POST endpoint for exporting training data",
+        "Supports date range and answer filters",
+        "Exports to JSON format",
+        "Used for model retraining"
+      ]
+    },
+    {
+      "name": "BERT Classifier",
+      "entityType": "ML Model",
+      "observations": [
+        "Pre-trained BERT model for sequence classification",
+        "Located in bert_classifier directory",
+        "Fast inference for most cases",
+        "Provides confidence scores",
+        "Binary classification: accepted/rejected"
+      ]
+    },
+    {
+      "name": "Sentence Model",
+      "entityType": "Data Model",
+      "observations": [
+        "Pydantic model for single sentence input",
+        "Fields: sentence (str), llm (bool)",
+        "Validates sentence is not empty",
+        "Used for request validation"
+      ]
+    },
+    {
+      "name": "BatchSentences Model",
+      "entityType": "Data Model",
+      "observations": [
+        "Pydantic model for batch processing",
+        "Fields: sentences (List[str]), llm (bool)",
+        "Validates non-empty list",
+        "Enables bulk classification"
+      ]
+    }
+  ],
+  "relations": []
+}

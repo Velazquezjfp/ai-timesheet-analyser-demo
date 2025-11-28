@@ -1,0 +1,17 @@
+{
+  "last_commit": "35f7a248cf795896f913a2118e7d5bf871f9835f",
+  "last_sync_timestamp": "2025-10-01T00:00:00Z",
+  "sync_mode": "bootstrap",
+  "tracked_paths": [
+    "db_schema.sql",
+    "db_manager.py",
+    "init_database.py",
+    "export_utils.py",
+    "main.py",
+    "dashboard/src/dashboard.py",
+    "dashboard/src/ai_insights.py"
+  ],
+  "documentation_version": "1.0",
+  "schema_version": "1.0",
+  "notes": "Initial bootstrap documentation generation. Tracked all database-related files including schema definitions, database managers, initialization scripts, export utilities, and API endpoints that interact with the database."
+}

@@ -1,0 +1,60 @@
+version: '3.8'
+
+services:
+  # AI Inference API Service
+  inference-api:
+    build: 
+      context: .
+      dockerfile: dockerfile
+    container_name: ai-inference-api
+    ports:
+      - "8000:80"
+    volumes:
+      - ./shared/data:/app/shared/data
+    environment:
+      - DATABASE_PATH=/app/shared/data/inference_results.db
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - inference-network
+
+  # Dashboard Service
+  # IMPORTANT! modify FLASK_APP_PREFIX= to assign a subdomain endpoint. In server I use /dashboard, this allows the app to work on inferencing point on the main domain and Dashbaord to work onuder a subdomain. 
+  # FLASK_ENV: set to "development" for local dev with debug mode, "production" for deployment with Gunicorn
+  dashboard:
+    build:
+      context: .
+      dockerfile: dashboard/dockerfile
+    container_name: ai-inference-dashboard
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./shared/data:/app/shared/data
+    environment:
+      - DATABASE_PATH=/app/shared/data/inference_results.db
+      - FLASK_APP_PREFIX=
+      - FLASK_ENV=development
+      - GUNICORN_WORKERS=2
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+    depends_on:
+      - inference-api
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - inference-network
+
+
+networks:
+  inference-network:
+    driver: bridge

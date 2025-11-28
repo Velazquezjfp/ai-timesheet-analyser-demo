@@ -1,0 +1,194 @@
+{
+  "last_commit": "56089ce3728d2703953da7474704bb15a8cff881",
+  "last_sync": "2025-10-02T00:00:00.000Z",
+  "tracked_paths": [
+    "main.py",
+    "db_manager.py",
+    "prompt_expert.py",
+    "nlp_explain.py",
+    "dashboard/src/dashboard.py",
+    "dashboard/src/ai_insights.py",
+    "dashboard/static/dashboard.css",
+    "dashboard/static/dashboard.js",
+    "dashboard/templates/dashboard.html",
+    "db_schema.sql",
+    "swagger.yaml"
+  ],
+  "documentation_generated": [
+    "docs/apis/openapi.json",
+    "docs/apis/openapi.yaml",
+    "docs/apis/endpoints.md",
+    "docs/apis/authentication.md",
+    "docs/apis/api-changelog.md"
+  ],
+  "api_endpoints": [
+    {
+      "path": "/predict",
+      "method": "POST",
+      "source": "main.py:50-119",
+      "description": "Primary inference endpoint for compliance analysis"
+    },
+    {
+      "path": "/health",
+      "method": "GET",
+      "source": "main.py:329-344",
+      "description": "Health check endpoint"
+    },
+    {
+      "path": "/stats/recent",
+      "method": "GET",
+      "source": "main.py:279-286",
+      "description": "Recent inference results"
+    },
+    {
+      "path": "/stats/daily",
+      "method": "GET",
+      "source": "main.py:288-295",
+      "description": "Daily aggregated statistics"
+    },
+    {
+      "path": "/stats/performance",
+      "method": "GET",
+      "source": "main.py:297-304",
+      "description": "Model performance metrics"
+    },
+    {
+      "path": "/export/training-data",
+      "method": "POST",
+      "source": "main.py:306-327",
+      "description": "Export training data to JSON"
+    },
+    {
+      "path": "/admin/reset-database",
+      "method": "POST",
+      "source": "main.py:346-369",
+      "description": "Reset database by deleting all inference records (Admin)"
+    }
+  ],
+  "dashboard_endpoints": [
+    {
+      "path": "/",
+      "method": "GET",
+      "source": "dashboard/src/dashboard.py:159-162",
+      "description": "Main dashboard page"
+    },
+    {
+      "path": "/api/stats",
+      "method": "GET",
+      "source": "dashboard/src/dashboard.py:164-211",
+      "description": "Dashboard statistics API"
+    },
+    {
+      "path": "/api/export",
+      "method": "GET",
+      "source": "dashboard/src/dashboard.py:213-240",
+      "description": "Data export endpoint"
+    },
+    {
+      "path": "/api/config",
+      "method": "GET",
+      "source": "dashboard/src/dashboard.py:242-247",
+      "description": "Frontend configuration"
+    },
+    {
+      "path": "/health",
+      "method": "GET",
+      "source": "dashboard/src/dashboard.py:249-269",
+      "description": "Dashboard health check"
+    }
+  ],
+  "database_schema": {
+    "tables": [
+      {
+        "name": "inference_results",
+        "description": "Main table for inference logging",
+        "key_columns": [
+          "id",
+          "timestamp",
+          "sentence",
+          "answer",
+          "reason",
+          "mode",
+          "score",
+          "batch_id",
+          "entropy_value",
+          "name_detected",
+          "detected_name",
+          "deep_thinking",
+          "processing_time_ms",
+          "language"
+        ],
+        "admin_operations": [
+          "DELETE FROM inference_results (reset_database method)"
+        ]
+      },
+      {
+        "name": "ai_insights",
+        "description": "Cached AI-generated insights",
+        "key_columns": [
+          "id",
+          "timestamp",
+          "insight_type",
+          "content",
+          "metadata",
+          "expires_at"
+        ]
+      }
+    ],
+    "views": [
+      {
+        "name": "daily_stats",
+        "description": "Aggregated daily statistics view"
+      },
+      {
+        "name": "model_performance",
+        "description": "Model performance metrics view"
+      }
+    ]
+  },
+  "external_dependencies": [
+    {
+      "name": "Google Gemini 2.0 Flash",
+      "type": "External LLM API",
+      "usage": "Deep analysis for uncertain classifications"
+    },
+    {
+      "name": "BERT Classifier",
+      "type": "ML Model",
+      "location": "bert_classifier/",
+      "usage": "Primary fast classification"
+    },
+    {
+      "name": "spaCy Models",
+      "type": "NLP Models",
+      "models": [
+        "en_core_web_lg",
+        "de_core_news_lg"
+      ],
+      "usage": "Name detection and entity recognition"
+    }
+  ],
+  "notes": [
+    "Initial documentation generation in bootstrap mode",
+    "All API endpoints documented with examples",
+    "Authentication documentation covers current (no auth) and future plans",
+    "Changelog established for version 1.0.0",
+    "Dashboard endpoints tracked separately as different service",
+    "Database schema documented from db_schema.sql",
+    "OpenAPI specs generated in both JSON and YAML formats",
+    "2025-10-01 16:45 - Version 1.0.1: Dashboard bug fix for total_inferences calculation",
+    "Added dashboard/static/dashboard.css to tracked paths (CSS changes in commit a9e479f)",
+    "Dashboard internal methods added: get_total_count() and get_answer_counts()",
+    "No API contract changes, only internal implementation improvements",
+    "2025-10-02 00:00 - Version 1.1.0: Database reset functionality (Requirement F-004)",
+    "Added POST /admin/reset-database endpoint with safety code authentication",
+    "Backend: Added InferenceDB.reset_database() method in db_manager.py:192-204",
+    "Frontend: Added dashboard admin actions section with reset button",
+    "Frontend: Added resetDatabase() JavaScript function in dashboard.js:387-432",
+    "Tracked files expanded: dashboard/static/dashboard.js, dashboard/templates/dashboard.html",
+    "API version bumped from 1.0.1 to 1.1.0 (feature addition)",
+    "New response codes: 403 (Forbidden), 405 (Method Not Allowed)",
+    "Security: Safety code validation at both API and database layer",
+    "Documentation: Complete Admin Endpoints section added to all API docs"
+  ]
+}

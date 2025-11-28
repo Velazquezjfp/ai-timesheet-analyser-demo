@@ -1,0 +1,1317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Knowledge Graph Visualization - code-graph</title>
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+
+        .container {
+            max-width: 100%;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 20px;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+
+        .graph-path {
+            font-size: 12px;
+            color: #666;
+            margin-top: 8px;
+            font-family: monospace;
+            background: #f8f9fa;
+            padding: 4px 8px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 10px;
+        }
+
+        .stat {
+            text-align: center;
+        }
+
+        .stat-number {
+            font-size: 24px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .stat-label {
+            font-size: 14px;
+            color: #666;
+        }
+
+        .graph-container {
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .controls {
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+            display: flex;
+            gap: 15px;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        .control-group {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .control-group label {
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        .control-group select, .control-group button {
+            padding: 5px 10px;
+            border: 1px solid #ddd;
+            border-radius: 4px;
+            font-size: 14px;
+        }
+
+        .control-group button {
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+            border: none;
+        }
+
+        .control-group button:hover {
+            background: #0056b3;
+        }
+
+        #graph {
+            width: 100%;
+            height: 600px;
+            border: 1px solid #ddd;
+        }
+
+        .node {
+            cursor: pointer;
+            stroke: #fff;
+            stroke-width: 2px;
+        }
+
+        .link {
+            fill: none;
+            stroke: #999;
+            stroke-width: 1.5px;
+            marker-end: url(#arrowhead);
+        }
+
+        .node-label {
+            font-size: 12px;
+            font-weight: bold;
+            text-anchor: middle;
+            pointer-events: none;
+            fill: #333;
+        }
+
+        .link-label {
+            font-size: 10px;
+            text-anchor: middle;
+            pointer-events: none;
+            fill: #666;
+        }
+
+        .tooltip {
+            position: absolute;
+            background: rgba(0, 0, 0, 0.9);
+            color: white;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 14px;
+            pointer-events: none;
+            max-width: 300px;
+            z-index: 1000;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+        }
+
+        .tooltip h3 {
+            margin: 0 0 8px 0;
+            font-size: 16px;
+            color: #4fc3f7;
+        }
+
+        .tooltip .type {
+            color: #81c784;
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .tooltip .observations {
+            margin-top: 8px;
+        }
+
+        .tooltip .observations h4 {
+            margin: 0 0 4px 0;
+            font-size: 12px;
+            color: #ffb74d;
+        }
+
+        .tooltip .observations ul {
+            margin: 0;
+            padding-left: 16px;
+        }
+
+        .tooltip .observations li {
+            font-size: 12px;
+            margin-bottom: 2px;
+        }
+
+        .legend {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 15px;
+            border-radius: 6px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+            max-width: 200px;
+        }
+
+        .legend h4 {
+            margin: 0 0 10px 0;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .legend-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 6px;
+            font-size: 12px;
+        }
+
+        .legend-color {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            margin-right: 8px;
+            border: 1px solid #ccc;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Knowledge Graph: code-graph</h1>
+            <div class="graph-path">/home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_copy2/docs/code-graph/code-graph.json</div>
+            <div class="stats">
+                <div class="stat">
+                    <div class="stat-number">38</div>
+                    <div class="stat-label">Entities</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">63</div>
+                    <div class="stat-label">Relations</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number">26</div>
+                    <div class="stat-label">Types</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="graph-container">
+            <div class="controls">
+                <div class="control-group">
+                    <label for="nodeSize">Node Size:</label>
+                    <select id="nodeSize">
+                        <option value="small">Small</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="large">Large</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <label for="linkDistance">Link Distance:</label>
+                    <select id="linkDistance">
+                        <option value="short">Short</option>
+                        <option value="medium" selected>Medium</option>
+                        <option value="long">Long</option>
+                    </select>
+                </div>
+                <div class="control-group">
+                    <button onclick="resetZoom()">Reset View</button>
+                </div>
+                <div class="control-group">
+                    <button onclick="centerGraph()">Center Graph</button>
+                </div>
+            </div>
+            <svg id="graph"></svg>
+            <div class="legend" id="legend"></div>
+        </div>
+    </div>
+
+    <div class="tooltip" id="tooltip" style="display: none;"></div>
+
+    <script>
+        // Data
+        const nodes = [
+        {
+                "id": "main.py",
+                "type": "API Module",
+                "observations": [
+                        "Main FastAPI application entry point",
+                        "Handles inference endpoints for AI timesheet compliance checking",
+                        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/main.py",
+                        "Imports: FastAPI, torch, transformers, spacy, langdetect, prompt_expert, nlp_explain, db_manager",
+                        "Loads BERT model for text classification",
+                        "Manages both single and batch sentence processing",
+                        "Implements entropy-based uncertainty detection",
+                        "Integrates with LLM (Gemini) for uncertain cases",
+                        "Provides admin endpoints for database management"
+                ],
+                "index": 0
+        },
+        {
+                "id": "FastAPI Application",
+                "type": "Framework",
+                "observations": [
+                        "Web framework for building APIs",
+                        "Handles HTTP requests and responses",
+                        "Provides automatic API documentation",
+                        "Manages routing for endpoints"
+                ],
+                "index": 1
+        },
+        {
+                "id": "/predict Endpoint",
+                "type": "API Endpoint",
+                "observations": [
+                        "POST endpoint for activity classification",
+                        "Accepts single sentence or batch of sentences",
+                        "Returns classification (accepted/rejected) with reasoning",
+                        "Supports LLM enable/disable flag",
+                        "Logs results to database",
+                        "Supports test mode via test parameter (main.py:31, 42)",
+                        "When test=true, skips all database logging operations (main.py:89-93, 103-119)",
+                        "Returns {\"results\": []} format for batch requests, single result for single requests",
+                        "Test mode enables validation without affecting database state"
+                ],
+                "index": 2
+        },
+        {
+                "id": "/health Endpoint",
+                "type": "API Endpoint",
+                "observations": [
+                        "GET endpoint for health checking",
+                        "Returns API and database status",
+                        "Used for Docker health checks",
+                        "Returns timestamp and model status"
+                ],
+                "index": 3
+        },
+        {
+                "id": "/stats/recent Endpoint",
+                "type": "API Endpoint",
+                "observations": [
+                        "GET endpoint for recent inference results",
+                        "Accepts limit parameter",
+                        "Returns recent classification results",
+                        "Used for monitoring and analytics"
+                ],
+                "index": 4
+        },
+        {
+                "id": "/stats/daily Endpoint",
+                "type": "API Endpoint",
+                "observations": [
+                        "GET endpoint for daily statistics",
+                        "Accepts days parameter",
+                        "Returns aggregated daily stats",
+                        "Shows trends over time"
+                ],
+                "index": 5
+        },
+        {
+                "id": "/stats/performance Endpoint",
+                "type": "API Endpoint",
+                "observations": [
+                        "GET endpoint for model performance metrics",
+                        "Returns accuracy and performance data",
+                        "Used for model evaluation"
+                ],
+                "index": 6
+        },
+        {
+                "id": "/export/training-data Endpoint",
+                "type": "API Endpoint",
+                "observations": [
+                        "POST endpoint for exporting training data",
+                        "Supports date range and answer filters",
+                        "Exports to JSON format",
+                        "Used for model retraining"
+                ],
+                "index": 7
+        },
+        {
+                "id": "/admin/reset-database Endpoint",
+                "type": "API Endpoint",
+                "observations": [
+                        "POST endpoint for database reset (main.py:346)",
+                        "Requires safety_code validation (270195)",
+                        "Returns deleted record count on success",
+                        "Response 200: {message, deleted_records}",
+                        "Response 403: Invalid/missing safety code",
+                        "Response 500: Database error",
+                        "Only accepts POST method (405 for GET/PUT/DELETE)"
+                ],
+                "index": 8
+        },
+        {
+                "id": "/api/stats Endpoint",
+                "type": "API Endpoint",
+                "observations": [
+                        "GET endpoint for dashboard statistics",
+                        "Returns summary.total_inferences",
+                        "Returns summary.bert_usage and llm_usage",
+                        "Affected by database reset (all counters return 0)",
+                        "Provides real-time dashboard metrics"
+                ],
+                "index": 9
+        },
+        {
+                "id": "BERT Classifier",
+                "type": "ML Model",
+                "observations": [
+                        "Pre-trained BERT model for sequence classification",
+                        "Located in bert_classifier directory",
+                        "Fast inference for most cases",
+                        "Provides confidence scores",
+                        "Binary classification: accepted/rejected"
+                ],
+                "index": 10
+        },
+        {
+                "id": "Sentence Model",
+                "type": "Data Model",
+                "observations": [
+                        "Pydantic model for single sentence input",
+                        "Fields: sentence (str), llm (bool)",
+                        "Validates sentence is not empty",
+                        "Used for request validation",
+                        "Fields: sentence (str), llm (bool), test (bool)",
+                        "test parameter allows skipping database logging for testing purposes (default: False)"
+                ],
+                "index": 11
+        },
+        {
+                "id": "BatchSentences Model",
+                "type": "Data Model",
+                "observations": [
+                        "Pydantic model for batch processing",
+                        "Fields: sentences (List[str]), llm (bool)",
+                        "Validates non-empty list",
+                        "Enables bulk classification",
+                        "Fields: sentences (List[str]), llm (bool), test (bool)",
+                        "test parameter allows skipping database logging in batch mode (default: False)"
+                ],
+                "index": 12
+        },
+        {
+                "id": "db_manager.py",
+                "type": "Database Module",
+                "observations": [
+                        "Database management module for inference results",
+                        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/db_manager.py",
+                        "Uses SQLite for data storage",
+                        "Handles inference result logging",
+                        "Provides data export functionality",
+                        "Manages batch processing records",
+                        "Creates database views for statistics"
+                ],
+                "index": 13
+        },
+        {
+                "id": "InferenceDB Class",
+                "type": "Database Class",
+                "observations": [
+                        "Main database handler class",
+                        "Methods: log_inference, log_batch_inferences, get_recent_results",
+                        "Methods: get_daily_stats, export_for_training, export_to_json",
+                        "Methods: get_model_performance, cleanup_old_records, reset_database",
+                        "Manages SQLite connections",
+                        "Handles schema initialization",
+                        "Provides admin operations with safety validations"
+                ],
+                "index": 14
+        },
+        {
+                "id": "inference_results Table",
+                "type": "Database Table",
+                "observations": [
+                        "Primary table for storing inference results",
+                        "Columns: id, timestamp, sentence, answer, reason, mode, score",
+                        "Additional columns: batch_id, entropy_value, name_detected",
+                        "Columns: detected_name, deep_thinking, processing_time_ms, language",
+                        "Indexed on timestamp and batch_id",
+                        "Supports admin reset operation via DELETE statement",
+                        "Reset affects daily_stats and model_performance views"
+                ],
+                "index": 15
+        },
+        {
+                "id": "prompt_expert.py",
+                "type": "LLM Module",
+                "observations": [
+                        "Handles LLM integration for complex classifications",
+                        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/prompt_expert.py",
+                        "Uses Google Gemini 2.0 Flash model",
+                        "Contains detailed prompt engineering",
+                        "Provides German language responses",
+                        "Handles uncertain classification cases"
+                ],
+                "index": 16
+        },
+        {
+                "id": "prompt_llm Function",
+                "type": "Function",
+                "observations": [
+                        "Main function for LLM classification",
+                        "Takes activity text as input",
+                        "Returns JSON with answer and reason",
+                        "Contains comprehensive rule set",
+                        "Includes examples of accepted/rejected activities",
+                        "Bilingual support (English/German)"
+                ],
+                "index": 17
+        },
+        {
+                "id": "nlp_explain.py",
+                "type": "NLP Module",
+                "observations": [
+                        "Provides rejection reason explanations",
+                        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/nlp_explain.py",
+                        "Uses NLTK for text processing",
+                        "Implements stemming and stopword removal",
+                        "Supports English and German",
+                        "Loads rejection cases from JSON files"
+                ],
+                "index": 18
+        },
+        {
+                "id": "provide_rejection_reasons Function",
+                "type": "Function",
+                "observations": [
+                        "Main function for generating rejection explanations",
+                        "Detects language using langdetect",
+                        "Applies stemming and preprocessing",
+                        "Matches against predefined rejection patterns",
+                        "Returns German language explanations"
+                ],
+                "index": 19
+        },
+        {
+                "id": "dashboard.py",
+                "type": "Dashboard Module",
+                "observations": [
+                        "Flask application for analytics dashboard",
+                        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/dashboard/src/dashboard.py",
+                        "Provides web UI for monitoring",
+                        "Displays statistics and charts",
+                        "Supports data export functionality",
+                        "Integrates AI insights"
+                ],
+                "index": 20
+        },
+        {
+                "id": "dashboard.html",
+                "type": "Frontend Template",
+                "observations": [
+                        "Main dashboard HTML template",
+                        "Located at: dashboard/templates/dashboard.html",
+                        "Contains Admin Actions section (line 115-122)",
+                        "Includes reset database button with confirmation",
+                        "Displays inference statistics and charts",
+                        "Integrates with dashboard.js for interactivity"
+                ],
+                "index": 21
+        },
+        {
+                "id": "dashboard.js",
+                "type": "Frontend Script",
+                "observations": [
+                        "Dashboard JavaScript functionality",
+                        "Located at: dashboard/static/dashboard.js",
+                        "Implements resetDatabase() function (line 387-432)",
+                        "Handles user prompt for safety code validation",
+                        "Makes POST request to /admin/reset-database",
+                        "Displays success/error messages",
+                        "Manages dashboard UI interactions"
+                ],
+                "index": 22
+        },
+        {
+                "id": "DashboardDB Class",
+                "type": "Dashboard Database Class",
+                "observations": [
+                        "Database interface for dashboard",
+                        "Methods: get_recent_inferences, get_daily_stats, get_total_count, get_answer_counts",
+                        "Methods: get_rejection_reasons, get_mode_distribution",
+                        "Methods: get_score_distribution, export_data",
+                        "Read-only access to inference database"
+                ],
+                "index": 23
+        },
+        {
+                "id": "ai_insights.py",
+                "type": "AI Analytics Module",
+                "observations": [
+                        "AI-powered insights generator",
+                        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/dashboard/src/ai_insights.py",
+                        "Uses Gemini Flash 2.0 for analysis",
+                        "Generates pattern analysis",
+                        "Provides quality assessment",
+                        "Implements caching for efficiency"
+                ],
+                "index": 24
+        },
+        {
+                "id": "AIInsightsGenerator Class",
+                "type": "Analytics Class",
+                "observations": [
+                        "Main class for generating AI insights",
+                        "Methods: generate_pattern_analysis, generate_quality_assessment",
+                        "Methods: get_cached_insight, store_insight",
+                        "Analyzes classification patterns",
+                        "Provides actionable recommendations",
+                        "Caches results to reduce API calls"
+                ],
+                "index": 25
+        },
+        {
+                "id": "export_utils.py",
+                "type": "Export Module",
+                "observations": [
+                        "Standalone data export utility",
+                        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/export_utils.py",
+                        "Supports CSV, JSON, BERT training format",
+                        "Provides performance analysis export",
+                        "Command-line interface",
+                        "Integrates with pandas for data processing"
+                ],
+                "index": 26
+        },
+        {
+                "id": "init_database.py",
+                "type": "Database Init Module",
+                "observations": [
+                        "Database initialization script",
+                        "Located at: /home/javiervel/clients/bosenet/ai-timesheet/inference/docker_files_api_2/init_database.py",
+                        "Creates database schema",
+                        "Sets up tables and indexes",
+                        "Creates views for statistics"
+                ],
+                "index": 27
+        },
+        {
+                "id": "Docker Compose Stack",
+                "type": "Infrastructure",
+                "observations": [
+                        "Container orchestration configuration",
+                        "Services: inference-api, dashboard",
+                        "Shared volume for database",
+                        "Network: inference-network",
+                        "Health checks configured",
+                        "Environment variable management"
+                ],
+                "index": 28
+        },
+        {
+                "id": "inference-api Service",
+                "type": "Docker Service",
+                "observations": [
+                        "Main API container",
+                        "Port mapping: 8000:80",
+                        "Volume mount: ./shared/data",
+                        "Environment: DATABASE_PATH, GOOGLE_API_KEY",
+                        "Health check on /health endpoint"
+                ],
+                "index": 29
+        },
+        {
+                "id": "dashboard Service",
+                "type": "Docker Service",
+                "observations": [
+                        "Dashboard container",
+                        "Port mapping: 8001:8001",
+                        "Volume mount: ./shared/data",
+                        "Environment: FLASK_APP_PREFIX, FLASK_ENV",
+                        "Depends on inference-api",
+                        "Uses Gunicorn for production"
+                ],
+                "index": 30
+        },
+        {
+                "id": "SpaCy Models",
+                "type": "NLP Models",
+                "observations": [
+                        "Language models for NER",
+                        "English: en_core_web_lg",
+                        "German: de_core_news_lg",
+                        "Used for person name detection",
+                        "Part of rejection logic"
+                ],
+                "index": 31
+        },
+        {
+                "id": "Test Suite",
+                "type": "Testing Framework",
+                "observations": [
+                        "Comprehensive test coverage",
+                        "Located in tests directory",
+                        "test_inference_api.py: API endpoint tests",
+                        "test_database.py: Database operations tests",
+                        "Pytest framework",
+                        "Includes edge case testing"
+                ],
+                "index": 32
+        },
+        {
+                "id": "case_rejection_english.json",
+                "type": "Configuration File",
+                "observations": [
+                        "English rejection patterns",
+                        "Located at: json_files/case_rejection_english.json",
+                        "Contains rejection keywords and warnings",
+                        "Used by nlp_explain module"
+                ],
+                "index": 33
+        },
+        {
+                "id": "case_rejection_german.json",
+                "type": "Configuration File",
+                "observations": [
+                        "German rejection patterns",
+                        "Located at: json_files/case_rejection_german.json",
+                        "Contains rejection keywords and warnings",
+                        "Used by nlp_explain module"
+                ],
+                "index": 34
+        },
+        {
+                "id": "Gemini 2.0 Flash",
+                "type": "External LLM",
+                "observations": [
+                        "Google's language model",
+                        "Used for uncertain classifications",
+                        "Accessed via Google AI API",
+                        "Provides reasoning for decisions",
+                        "Handles complex edge cases"
+                ],
+                "index": 35
+        },
+        {
+                "id": "SQLite Database",
+                "type": "Database System",
+                "observations": [
+                        "Lightweight database engine",
+                        "File-based storage",
+                        "Path: shared/data/inference_results.db",
+                        "Shared between API and dashboard",
+                        "Persistent storage for all inference results"
+                ],
+                "index": 36
+        },
+        {
+                "id": "process_single_sentence Function",
+                "type": "Function",
+                "observations": [
+                        "Core sentence processing function in main.py:175",
+                        "Parameters: test_sentence (str), llm_enabled (bool), test_mode (bool)",
+                        "Returns classification result dictionary",
+                        "Handles BERT classification and optional LLM fallback",
+                        "Called by /predict endpoint for both single and batch processing"
+                ],
+                "index": 37
+        }
+];
+        const links = [
+        {
+                "source": "main.py",
+                "target": "FastAPI Application",
+                "type": "uses"
+        },
+        {
+                "source": "main.py",
+                "target": "db_manager.py",
+                "type": "imports"
+        },
+        {
+                "source": "main.py",
+                "target": "prompt_expert.py",
+                "type": "imports"
+        },
+        {
+                "source": "main.py",
+                "target": "nlp_explain.py",
+                "type": "imports"
+        },
+        {
+                "source": "main.py",
+                "target": "BERT Classifier",
+                "type": "loads"
+        },
+        {
+                "source": "main.py",
+                "target": "SpaCy Models",
+                "type": "loads"
+        },
+        {
+                "source": "main.py",
+                "target": "/predict Endpoint",
+                "type": "defines"
+        },
+        {
+                "source": "main.py",
+                "target": "/health Endpoint",
+                "type": "defines"
+        },
+        {
+                "source": "main.py",
+                "target": "/stats/recent Endpoint",
+                "type": "defines"
+        },
+        {
+                "source": "main.py",
+                "target": "/stats/daily Endpoint",
+                "type": "defines"
+        },
+        {
+                "source": "main.py",
+                "target": "/stats/performance Endpoint",
+                "type": "defines"
+        },
+        {
+                "source": "main.py",
+                "target": "/export/training-data Endpoint",
+                "type": "defines"
+        },
+        {
+                "source": "main.py",
+                "target": "/admin/reset-database Endpoint",
+                "type": "defines"
+        },
+        {
+                "source": "main.py",
+                "target": "/api/stats Endpoint",
+                "type": "defines"
+        },
+        {
+                "source": "/predict Endpoint",
+                "target": "Sentence Model",
+                "type": "validates_with"
+        },
+        {
+                "source": "/predict Endpoint",
+                "target": "BatchSentences Model",
+                "type": "validates_with"
+        },
+        {
+                "source": "/predict Endpoint",
+                "target": "BERT Classifier",
+                "type": "uses"
+        },
+        {
+                "source": "/predict Endpoint",
+                "target": "prompt_llm Function",
+                "type": "calls"
+        },
+        {
+                "source": "/predict Endpoint",
+                "target": "InferenceDB Class",
+                "type": "logs_to"
+        },
+        {
+                "source": "db_manager.py",
+                "target": "InferenceDB Class",
+                "type": "defines"
+        },
+        {
+                "source": "InferenceDB Class",
+                "target": "SQLite Database",
+                "type": "connects_to"
+        },
+        {
+                "source": "InferenceDB Class",
+                "target": "inference_results Table",
+                "type": "manages"
+        },
+        {
+                "source": "prompt_expert.py",
+                "target": "prompt_llm Function",
+                "type": "defines"
+        },
+        {
+                "source": "prompt_llm Function",
+                "target": "Gemini 2.0 Flash",
+                "type": "calls"
+        },
+        {
+                "source": "nlp_explain.py",
+                "target": "provide_rejection_reasons Function",
+                "type": "defines"
+        },
+        {
+                "source": "provide_rejection_reasons Function",
+                "target": "case_rejection_english.json",
+                "type": "reads"
+        },
+        {
+                "source": "provide_rejection_reasons Function",
+                "target": "case_rejection_german.json",
+                "type": "reads"
+        },
+        {
+                "source": "dashboard.py",
+                "target": "DashboardDB Class",
+                "type": "defines"
+        },
+        {
+                "source": "dashboard.py",
+                "target": "ai_insights.py",
+                "type": "imports"
+        },
+        {
+                "source": "DashboardDB Class",
+                "target": "SQLite Database",
+                "type": "connects_to"
+        },
+        {
+                "source": "ai_insights.py",
+                "target": "AIInsightsGenerator Class",
+                "type": "defines"
+        },
+        {
+                "source": "AIInsightsGenerator Class",
+                "target": "Gemini 2.0 Flash",
+                "type": "calls"
+        },
+        {
+                "source": "AIInsightsGenerator Class",
+                "target": "SQLite Database",
+                "type": "analyzes"
+        },
+        {
+                "source": "export_utils.py",
+                "target": "InferenceDB Class",
+                "type": "uses"
+        },
+        {
+                "source": "export_utils.py",
+                "target": "SQLite Database",
+                "type": "exports_from"
+        },
+        {
+                "source": "init_database.py",
+                "target": "SQLite Database",
+                "type": "initializes"
+        },
+        {
+                "source": "init_database.py",
+                "target": "inference_results Table",
+                "type": "creates"
+        },
+        {
+                "source": "Docker Compose Stack",
+                "target": "inference-api Service",
+                "type": "orchestrates"
+        },
+        {
+                "source": "Docker Compose Stack",
+                "target": "dashboard Service",
+                "type": "orchestrates"
+        },
+        {
+                "source": "inference-api Service",
+                "target": "main.py",
+                "type": "runs"
+        },
+        {
+                "source": "dashboard Service",
+                "target": "dashboard.py",
+                "type": "runs"
+        },
+        {
+                "source": "inference-api Service",
+                "target": "SQLite Database",
+                "type": "mounts_volume"
+        },
+        {
+                "source": "dashboard Service",
+                "target": "SQLite Database",
+                "type": "mounts_volume"
+        },
+        {
+                "source": "dashboard Service",
+                "target": "inference-api Service",
+                "type": "depends_on"
+        },
+        {
+                "source": "Test Suite",
+                "target": "/predict Endpoint",
+                "type": "tests"
+        },
+        {
+                "source": "Test Suite",
+                "target": "/health Endpoint",
+                "type": "tests"
+        },
+        {
+                "source": "Test Suite",
+                "target": "/stats/recent Endpoint",
+                "type": "tests"
+        },
+        {
+                "source": "Test Suite",
+                "target": "InferenceDB Class",
+                "type": "tests"
+        },
+        {
+                "source": "/stats/recent Endpoint",
+                "target": "InferenceDB Class",
+                "type": "queries"
+        },
+        {
+                "source": "/stats/daily Endpoint",
+                "target": "InferenceDB Class",
+                "type": "queries"
+        },
+        {
+                "source": "/stats/performance Endpoint",
+                "target": "InferenceDB Class",
+                "type": "queries"
+        },
+        {
+                "source": "/export/training-data Endpoint",
+                "target": "InferenceDB Class",
+                "type": "exports_via"
+        },
+        {
+                "source": "/health Endpoint",
+                "target": "InferenceDB Class",
+                "type": "checks"
+        },
+        {
+                "source": "/admin/reset-database Endpoint",
+                "target": "InferenceDB Class",
+                "type": "calls"
+        },
+        {
+                "source": "InferenceDB Class",
+                "target": "inference_results Table",
+                "type": "deletes_from"
+        },
+        {
+                "source": "/api/stats Endpoint",
+                "target": "InferenceDB Class",
+                "type": "queries"
+        },
+        {
+                "source": "/api/stats Endpoint",
+                "target": "inference_results Table",
+                "type": "reads"
+        },
+        {
+                "source": "dashboard.html",
+                "target": "dashboard.js",
+                "type": "includes"
+        },
+        {
+                "source": "dashboard.js",
+                "target": "/admin/reset-database Endpoint",
+                "type": "calls"
+        },
+        {
+                "source": "dashboard.py",
+                "target": "dashboard.html",
+                "type": "renders"
+        },
+        {
+                "source": "Test Suite",
+                "target": "/admin/reset-database Endpoint",
+                "type": "tests"
+        },
+        {
+                "source": "/predict Endpoint",
+                "target": "process_single_sentence Function",
+                "type": "calls"
+        },
+        {
+                "source": "process_single_sentence Function",
+                "target": "BERT Classifier",
+                "type": "uses"
+        }
+];
+
+        // Set up dimensions and margins
+        const margin = {top: 20, right: 20, bottom: 20, left: 20};
+        const width = 1200;
+        const height = 600;
+
+        // Create SVG
+        const svg = d3.select("#graph")
+            .attr("width", width)
+            .attr("height", height);
+
+        // Create groups for zoomable content
+        const container = svg.append("g");
+
+        // Define zoom behavior
+        const zoom = d3.zoom()
+            .scaleExtent([0.1, 4])
+            .on("zoom", function(event) {
+                container.attr("transform", event.transform);
+            });
+
+        svg.call(zoom);
+
+        // Color scale for node types
+        const entityTypes = [...new Set(nodes.map(d => d.type))];
+        const colorScale = d3.scaleOrdinal()
+            .domain(entityTypes)
+            .range(d3.schemeCategory10);
+
+        // Create legend
+        function createLegend() {
+            const legend = d3.select("#legend");
+            legend.append("h4").text("Entity Types");
+
+            const items = legend.selectAll(".legend-item")
+                .data(entityTypes)
+                .enter()
+                .append("div")
+                .attr("class", "legend-item");
+
+            items.append("div")
+                .attr("class", "legend-color")
+                .style("background-color", d => colorScale(d));
+
+            items.append("span")
+                .text(d => d);
+        }
+
+        // Define arrow marker
+        svg.append("defs").append("marker")
+            .attr("id", "arrowhead")
+            .attr("viewBox", "-0 -5 10 10")
+            .attr("refX", 20)
+            .attr("refY", 0)
+            .attr("orient", "auto")
+            .attr("markerWidth", 8)
+            .attr("markerHeight", 8)
+            .attr("xoverflow", "visible")
+            .append("svg:path")
+            .attr("d", "M 0,-5 L 10 ,0 L 0,5")
+            .attr("fill", "#999")
+            .style("stroke", "none");
+
+        // Create force simulation
+        let simulation = d3.forceSimulation(nodes)
+            .force("link", d3.forceLink(links).id(d => d.id).distance(100))
+            .force("charge", d3.forceManyBody().strength(-400))
+            .force("center", d3.forceCenter(width / 2, height / 2))
+            .force("collision", d3.forceCollide().radius(25));
+
+        // Create links
+        const link = container.append("g")
+            .selectAll("line")
+            .data(links)
+            .enter().append("line")
+            .attr("class", "link");
+
+        // Create link labels
+        const linkLabel = container.append("g")
+            .selectAll("text")
+            .data(links)
+            .enter().append("text")
+            .attr("class", "link-label")
+            .text(d => d.type);
+
+        // Create nodes
+        const node = container.append("g")
+            .selectAll("circle")
+            .data(nodes)
+            .enter().append("circle")
+            .attr("class", "node")
+            .attr("r", 12)
+            .attr("fill", d => colorScale(d.type))
+            .call(d3.drag()
+                .on("start", dragstarted)
+                .on("drag", dragged)
+                .on("end", dragended));
+
+        // Create node labels
+        const nodeLabel = container.append("g")
+            .selectAll("text")
+            .data(nodes)
+            .enter().append("text")
+            .attr("class", "node-label")
+            .attr("dy", -15)
+            .text(d => d.id);
+
+        // Tooltip
+        const tooltip = d3.select("#tooltip");
+
+        // Node interactions
+        node
+            .on("mouseover", function(event, d) {
+                // Highlight node
+                d3.select(this).attr("stroke", "#333").attr("stroke-width", 3);
+
+                // Show tooltip
+                let tooltipContent = `<h3>${d.id}</h3>`;
+                tooltipContent += `<div class="type">Type: ${d.type}</div>`;
+
+                if (d.observations && d.observations.length > 0) {
+                    tooltipContent += '<div class="observations"><h4>Observations:</h4><ul>';
+                    d.observations.forEach(obs => {
+                        tooltipContent += `<li>${obs}</li>`;
+                    });
+                    tooltipContent += '</ul></div>';
+                }
+
+                tooltip.html(tooltipContent)
+                    .style("display", "block")
+                    .style("left", (event.pageX + 10) + "px")
+                    .style("top", (event.pageY + 10) + "px");
+            })
+            .on("mousemove", function(event) {
+                tooltip.style("left", (event.pageX + 10) + "px")
+                    .style("top", (event.pageY + 10) + "px");
+            })
+            .on("mouseout", function() {
+                // Remove highlight
+                d3.select(this).attr("stroke", "#fff").attr("stroke-width", 2);
+
+                // Hide tooltip
+                tooltip.style("display", "none");
+            })
+            .on("click", function(event, d) {
+                // Center on clicked node
+                const transform = d3.zoomTransform(svg.node());
+                const x = -d.x * transform.k + width / 2;
+                const y = -d.y * transform.k + height / 2;
+
+                svg.transition().duration(500).call(
+                    zoom.transform,
+                    d3.zoomIdentity.translate(x, y).scale(transform.k)
+                );
+            });
+
+        // Simulation tick
+        simulation.on("tick", () => {
+            link
+                .attr("x1", d => d.source.x)
+                .attr("y1", d => d.source.y)
+                .attr("x2", d => d.target.x)
+                .attr("y2", d => d.target.y);
+
+            linkLabel
+                .attr("x", d => (d.source.x + d.target.x) / 2)
+                .attr("y", d => (d.source.y + d.target.y) / 2);
+
+            node
+                .attr("cx", d => d.x)
+                .attr("cy", d => d.y);
+
+            nodeLabel
+                .attr("x", d => d.x)
+                .attr("y", d => d.y);
+        });
+
+        // Drag functions
+        function dragstarted(event) {
+            if (!event.active) simulation.alphaTarget(0.3).restart();
+            event.subject.fx = event.subject.x;
+            event.subject.fy = event.subject.y;
+        }
+
+        function dragged(event) {
+            event.subject.fx = event.x;
+            event.subject.fy = event.y;
+        }
+
+        function dragended(event) {
+            if (!event.active) simulation.alphaTarget(0);
+            event.subject.fx = null;
+            event.subject.fy = null;
+        }
+
+        // Control functions
+        function resetZoom() {
+            svg.transition().duration(500).call(
+                zoom.transform,
+                d3.zoomIdentity
+            );
+        }
+
+        function centerGraph() {
+            const bounds = container.node().getBBox();
+            const fullWidth = width;
+            const fullHeight = height;
+            const widthScale = fullWidth / bounds.width;
+            const heightScale = fullHeight / bounds.height;
+            const scale = Math.min(widthScale, heightScale) * 0.8;
+            const translate = [fullWidth / 2 - scale * bounds.x - scale * bounds.width / 2,
+                             fullHeight / 2 - scale * bounds.y - scale * bounds.height / 2];
+
+            svg.transition().duration(500).call(
+                zoom.transform,
+                d3.zoomIdentity.translate(translate[0], translate[1]).scale(scale)
+            );
+        }
+
+        // Control event listeners
+        d3.select("#nodeSize").on("change", function() {
+            const size = this.value;
+            const radius = size === "small" ? 8 : size === "large" ? 16 : 12;
+            node.attr("r", radius);
+            simulation.force("collision").radius(radius + 5);
+            simulation.restart();
+        });
+
+        d3.select("#linkDistance").on("change", function() {
+            const distance = this.value;
+            const dist = distance === "short" ? 50 : distance === "long" ? 150 : 100;
+            simulation.force("link").distance(dist);
+            simulation.restart();
+        });
+
+        // Initialize
+        createLegend();
+
+        // Auto-center after initial layout
+        setTimeout(() => {
+            centerGraph();
+        }, 1000);
+    </script>
+</body>
+</html>

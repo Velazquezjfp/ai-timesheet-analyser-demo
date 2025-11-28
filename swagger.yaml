@@ -1,0 +1,177 @@
+openapi: 3.0.0
+info:
+  title: Work Activity Description Compliance Analyzer
+  description: |
+    A FastAPI service that analyzes work activity descriptions for compliance.
+    
+    The service supports two processing modes:
+    - BERT Mode (Fast): Quick classification with confidence score
+    - LLM Mode (Slow): In-depth analysis using Language Model
+    
+    Key Features:
+    - Single and batch sentence processing
+    - Multilingual support (English and German)
+    - Detailed rejection reasons
+    - Configurable processing mode
+  version: 1.0.0
+  contact:
+    name: Bosenet AI Team
+    email: support@bosenet.ai
+
+servers:
+  - url: http://localhost:8000
+    description: Local development server
+
+paths:
+  /predict:
+    post:
+      summary: Analyze work activity description for compliance
+      description: |
+        Processes either a single sentence or a batch of sentences to determine 
+        compliance. Supports two processing modes:
+        
+        1. BERT Mode (Fast):
+        - Quick classification with confidence score
+        - Immediate decision based on pre-trained model
+        
+        2. LLM Mode (Slow):
+        - In-depth language model analysis
+        - More nuanced decision-making
+        - Triggered for uncertain or complex cases
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              oneOf:
+                - $ref: '#/components/schemas/SingleSentenceRequest'
+                - $ref: '#/components/schemas/BatchSentencesRequest'
+            examples:
+              Single Sentence - Default:
+                value:
+                  sentence: "Worked on project documentation for 2 hours"
+              Single Sentence - With LLM Disabled:
+                value:
+                  sentence: "Attended a team meeting discussing project strategy"
+                  llm: false
+              Batch Sentences:
+                value:
+                  sentences: 
+                    - "Prepared monthly financial report"
+                    - "Conducted client meeting and discussed project scope"
+                  llm: true
+      responses:
+        '200':
+          description: Successful analysis of work activity description
+          content:
+            application/json:
+              schema:
+                oneOf:
+                  - $ref: '#/components/schemas/SingleSentenceResponse'
+                  - $ref: '#/components/schemas/BatchSentencesResponse'
+              examples:
+                BERT Mode - Accepted:
+                  value:
+                    answer: "accepted"
+                    reason: ""
+                    mode: "BERT"
+                    score: 0.95
+                BERT Mode - Rejected:
+                  value:
+                    answer: "rejected"
+                    reason: "Detailed rejection reasons here"
+                    mode: "BERT"
+                    score: 0.65
+                LLM Mode - Accepted:
+                  value:
+                    answer: "accepted"
+                    reason: ""
+                    mode: "LLM"
+                Batch Response:
+                  value:
+                    - answer: "accepted"
+                      mode: "BERT"
+                      score: 0.92
+                    - answer: "rejected"
+                      reason: "Potential compliance issue detected"
+                      mode: "LLM"
+        '500':
+          description: Internal server error
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  detail:
+                    type: string
+                    example: "An unexpected error occurred during processing"
+
+components:
+  schemas:
+    SingleSentenceRequest:
+      type: object
+      properties:
+        sentence:
+          type: string
+          description: Single work activity description to analyze
+          example: "Worked on project documentation for 2 hours"
+        llm:
+          type: boolean
+          description: Enable/disable Language Model processing
+          default: true
+      required:
+        - sentence
+
+    BatchSentencesRequest:
+      type: object
+      properties:
+        sentences:
+          type: array
+          items:
+            type: string
+          description: List of work activity descriptions to analyze
+          example: 
+            - "Prepared monthly financial report"
+            - "Conducted client meeting and discussed project scope"
+        llm:
+          type: boolean
+          description: Enable/disable Language Model processing for the batch
+          default: true
+      required:
+        - sentences
+
+    SingleSentenceResponse:
+      type: object
+      properties:
+        answer:
+          type: string
+          enum: ["accepted", "rejected"]
+          description: Compliance determination
+        reason:
+          type: string
+          description: Detailed explanation for rejection (if applicable)
+        mode:
+          type: string
+          enum: ["BERT", "LLM"]
+          description: Processing mode used for analysis
+        score:
+          type: number
+          format: float
+          description: Confidence score (only present in BERT mode)
+          minimum: 0
+          maximum: 1
+      required:
+        - answer
+        - mode
+
+    BatchSentencesResponse:
+      type: array
+      items:
+        $ref: '#/components/schemas/SingleSentenceResponse'
+      description: Array of analysis results corresponding to input sentences
+
+tags:
+  - name: Compliance
+    description: Work activity description compliance analysis
+  - name: AI Processing
+    description: Machine learning-based text classification

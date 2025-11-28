@@ -1,0 +1,95 @@
+version: '3.8'
+
+# Production Configuration
+# Usage: docker-compose -f docker-compose.prod.yml up -d
+
+services:
+  # AI Inference API Service - Production
+  inference-api:
+    build: 
+      context: .
+      dockerfile: dockerfile
+    container_name: ai-inference-api-prod
+    # Port mapping required for NGINX proxy access
+    ports:
+      - "8000:80"
+    volumes:
+      - ./shared/data:/app/shared/data
+    environment:
+      - DATABASE_PATH=/app/shared/data/inference_results.db
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:80/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - inference-network
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          memory: 4G
+          cpus: '6'
+        reservations:
+          memory: 1G
+          cpus: '2'
+    # Production logging
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  # Dashboard Service - Production Mode
+  dashboard:
+    build:
+      context: .
+      dockerfile: dashboard/dockerfile
+    container_name: ai-inference-dashboard-prod
+    # Port mapping required for NGINX proxy access
+    ports:
+      - "8001:8001"
+    volumes:
+      - ./shared/data:/app/shared/data
+    environment:
+      - DATABASE_PATH=/app/shared/data/inference_results.db
+      - FLASK_APP_PREFIX=/dashboard         # Subdomain prefix for NGINX
+      - FLASK_ENV=production               # Production mode with Gunicorn
+      - GUNICORN_WORKERS=8
+      - LOG_LEVEL=info                     # Production log level
+      - WEB_CONCURRENCY=8                  # Additional Gunicorn setting
+      - MAX_WORKERS=8                      # Backup setting
+      - GOOGLE_API_KEY=${GOOGLE_API_KEY}   # Required for AI insights
+    depends_on:
+      - inference-api
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8001/dashboard/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 40s
+    networks:
+      - inference-network
+    # Resource limits
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+          cpus: '4'
+        reservations:
+          memory: 512M
+          cpus: '1'
+    # Production logging
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+networks:
+  inference-network:
+    driver: bridge

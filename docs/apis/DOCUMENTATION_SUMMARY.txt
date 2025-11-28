@@ -1,0 +1,297 @@
+================================================================================
+API DOCUMENTATION GENERATION SUMMARY
+================================================================================
+
+Generated: 2025-10-01
+Mode: Bootstrap (Initial Generation)
+Commit: b5df731e385a7266e237e0b6a93bf6504fcf3dc8
+
+================================================================================
+DOCUMENTATION FILES CREATED
+================================================================================
+
+1. openapi.json (748 lines)
+   - OpenAPI 3.0.3 specification in JSON format
+   - Machine-readable API schema
+   - Importable into Postman, Insomnia, Swagger Editor
+   - All 6 endpoints with full request/response schemas
+
+2. openapi.yaml (511 lines)
+   - OpenAPI 3.0.3 specification in YAML format
+   - Human-readable API schema
+   - Same content as JSON, easier to read/edit
+   - Validates against OpenAPI 3.0.3 standard
+
+3. endpoints.md (1,078 lines)
+   - Comprehensive endpoint reference documentation
+   - Detailed descriptions for all 6 API endpoints
+   - Code examples in cURL, Python, JavaScript
+   - Request/response formats with validation rules
+   - Error handling scenarios
+   - Performance considerations
+   - Source file references for each endpoint
+
+4. authentication.md (664 lines)
+   - Current authentication status (none - internal service)
+   - Network-level security measures
+   - HTTPS/TLS configuration details
+   - Input validation mechanisms
+   - Database security practices
+   - Rate limiting recommendations
+   - Data privacy and GDPR considerations
+   - Future authentication plans (API keys, JWT, OAuth2)
+   - Security best practices and checklists
+
+5. api-changelog.md (442 lines)
+   - Version 1.0.0 release notes
+   - Complete feature list and technical details
+   - Pre-release development history
+   - Planned changes for v1.1.0 and v1.2.0
+   - Deprecation policy
+   - Semantic versioning strategy
+   - Migration guide framework
+
+6. README.md (631 lines)
+   - Overview of all API documentation
+   - Quick start guide with examples
+   - Documentation structure explanation
+   - Interactive tools references
+   - Common use cases with code
+   - Performance guidelines
+   - Error handling patterns
+   - Support and resources
+
+7. .last-sync.json (metadata)
+   - Tracks 8 source code files
+   - Lists all 6 API endpoints with sources
+   - Lists 5 Dashboard endpoints
+   - Documents database schema (2 tables, 2 views)
+   - Records 3 external dependencies
+   - Sync timestamp and commit hash
+
+================================================================================
+API ENDPOINTS DOCUMENTED
+================================================================================
+
+Main Inference API (Port 8000):
+  1. POST   /predict                - Primary compliance analysis endpoint
+  2. GET    /health                 - Health check and monitoring
+  3. GET    /stats/recent           - Recent inference results
+  4. GET    /stats/daily            - Daily aggregated statistics
+  5. GET    /stats/performance      - Model performance metrics
+  6. POST   /export/training-data   - Export data for model training
+
+Dashboard API (Port 8001) - Referenced:
+  1. GET    /                       - Main dashboard page
+  2. GET    /api/stats              - Dashboard statistics
+  3. GET    /api/export             - Data export
+  4. GET    /api/config             - Frontend configuration
+  5. GET    /health                 - Dashboard health check
+
+================================================================================
+CODE EXAMPLES PROVIDED
+================================================================================
+
+Languages Covered:
+  - cURL (command-line examples)
+  - Python (requests library)
+  - JavaScript (Node.js with axios)
+
+Example Types:
+  - Single sentence classification
+  - Batch processing
+  - Statistics retrieval
+  - Data export
+  - Error handling with retry logic
+  - Health checks
+  - Dashboard integration
+
+================================================================================
+KEY FEATURES DOCUMENTED
+================================================================================
+
+Processing Modes:
+  - BERT Mode (Fast): ~100-150ms average response
+  - LLM Mode (Slow): ~1000-2000ms average response
+  - Automatic mode selection based on entropy
+  - Manual mode control via 'llm' parameter
+
+Classification Features:
+  - Single and batch sentence processing
+  - Name detection (English/German)
+  - Multilingual support (en/de)
+  - Confidence scoring (BERT mode)
+  - Detailed rejection reasons in German
+  - Database logging with metadata
+
+Data Models:
+  - Request validation via Pydantic
+  - Structured response formats
+  - Error response schemas
+  - Database schema with views
+
+Security:
+  - Network-level security (NGINX, firewall)
+  - HTTPS/TLS encryption
+  - Input validation
+  - SQL injection prevention
+  - No authentication (internal service)
+  - Future authentication plans documented
+
+================================================================================
+DATABASE SCHEMA DOCUMENTED
+================================================================================
+
+Tables:
+  1. inference_results
+     - Main inference logging table
+     - 14 columns including metadata
+     - Indexes on timestamp, batch_id, answer, mode
+     - Source: db_schema.sql
+
+  2. ai_insights
+     - Cached AI-generated insights
+     - 6 columns with expiration
+     - Source: dashboard/src/ai_insights.py
+
+Views:
+  1. daily_stats - Aggregated daily statistics
+  2. model_performance - Performance metrics by mode/answer
+
+================================================================================
+EXTERNAL DEPENDENCIES TRACKED
+================================================================================
+
+1. Google Gemini 2.0 Flash
+   - Type: External LLM API
+   - Usage: Deep analysis for uncertain classifications
+
+2. BERT Classifier
+   - Type: ML Model
+   - Location: bert_classifier/
+   - Usage: Primary fast classification
+
+3. spaCy Models
+   - Models: en_core_web_lg, de_core_news_lg
+   - Usage: Name detection and entity recognition
+
+================================================================================
+TRACKED SOURCE FILES
+================================================================================
+
+API Implementation:
+  1. main.py                     - Main FastAPI application
+  2. db_manager.py               - Database management
+  3. prompt_expert.py            - LLM integration
+  4. nlp_explain.py              - Rejection reason generation
+  5. db_schema.sql               - Database schema
+
+Dashboard:
+  6. dashboard/src/dashboard.py  - Flask dashboard app
+  7. dashboard/src/ai_insights.py - AI analytics
+
+Specifications:
+  8. swagger.yaml                - Existing OpenAPI spec
+
+================================================================================
+QUALITY METRICS
+================================================================================
+
+Documentation Completeness:
+  ✓ All 6 API endpoints fully documented
+  ✓ All request/response schemas defined
+  ✓ Code examples in 3 languages (cURL, Python, JS)
+  ✓ Error handling documented
+  ✓ Performance metrics provided
+  ✓ Security considerations covered
+  ✓ Future roadmap included
+
+OpenAPI Compliance:
+  ✓ OpenAPI 3.0.3 standard
+  ✓ Validates against schema
+  ✓ Importable into all major API tools
+  ✓ Both JSON and YAML formats
+  ✓ Complete with examples
+
+Documentation Standards:
+  ✓ Source file references included (x-source-file)
+  ✓ Clear section headers
+  ✓ Consistent formatting
+  ✓ Realistic examples
+  ✓ Cross-references between documents
+  ✓ Table of contents for navigation
+
+================================================================================
+USAGE INSTRUCTIONS
+================================================================================
+
+View Interactive Documentation:
+  - Swagger UI: http://localhost:8000/docs
+  - ReDoc:      http://localhost:8000/redoc
+
+Import OpenAPI Spec:
+  - Postman:   Import → File → openapi.json
+  - Insomnia:  Create → Import From File → openapi.yaml
+  - Swagger:   https://editor.swagger.io/ → Import → openapi.yaml
+
+Read Documentation:
+  - Start with:   docs/apis/README.md
+  - Endpoints:    docs/apis/endpoints.md
+  - Security:     docs/apis/authentication.md
+  - Changes:      docs/apis/api-changelog.md
+
+Validate Specs:
+  npx @apidevtools/swagger-cli validate docs/apis/openapi.yaml
+
+================================================================================
+NEXT STEPS
+================================================================================
+
+1. Review Documentation
+   - Check all endpoints are accurately described
+   - Verify code examples work correctly
+   - Validate OpenAPI specs in tools
+
+2. Test Examples
+   - Run cURL examples from endpoints.md
+   - Test Python and JavaScript code snippets
+   - Verify all responses match schemas
+
+3. Import to Tools
+   - Import OpenAPI spec into Postman/Insomnia
+   - Test all endpoints via API client
+   - Share collection with team
+
+4. Future Updates
+   - Documentation will auto-sync on code changes
+   - Review and approve changes via todo list
+   - Keep .last-sync.json updated
+
+================================================================================
+MAINTENANCE
+================================================================================
+
+Sync Mode:
+  - Next run will detect code changes via git diff
+  - Compares current commit vs last_commit in .last-sync.json
+  - Generates todo list of required documentation updates
+  - Waits for user approval before applying changes
+
+Manual Updates:
+  - Edit markdown files directly if needed
+  - Keep OpenAPI specs in sync with code
+  - Update .last-sync.json after manual changes
+  - Commit documentation with meaningful messages
+
+================================================================================
+CONTACT
+================================================================================
+
+For documentation questions:
+  Email: velazquez.jfp@gmail.com or javier.bosenet@hotmail.com
+
+For API issues:
+  Check: http://localhost:8000/docs (interactive docs)
+  Email: Technical support contact above
+
+================================================================================

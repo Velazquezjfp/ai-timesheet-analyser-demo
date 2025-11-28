@@ -1,0 +1,3386 @@
+[
+  {
+    "sentence": "Helped my team with the code base and presented next steps",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9955925345420837,
+    "timestamp": "2025-08-07 13:32:36",
+    "reason": ""
+  },
+  {
+    "sentence": "Served coffee",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-07 13:35:24",
+    "reason": "Serving coffee is an administrative task and not directly related to IT or technical work. It's a general office activity."
+  },
+  {
+    "sentence": "Daily",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.999477207660675,
+    "timestamp": "2025-08-07 13:35:49",
+    "reason": ""
+  },
+  {
+    "sentence": "Checked documentation with new scholar",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994459748268127,
+    "timestamp": "2025-08-07 13:52:59",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen; Arbeit mit Praktikanten"
+  },
+  {
+    "sentence": "Checked documentation with new scholar",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994459748268127,
+    "timestamp": "2025-08-07 14:32:04",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen; Arbeit mit Praktikanten"
+  },
+  {
+    "sentence": "Checked documentation with new scholar",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994459748268127,
+    "timestamp": "2025-08-08 10:56:23",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen; Arbeit mit Praktikanten"
+  },
+  {
+    "sentence": "Meeting",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994552731513977,
+    "timestamp": "2025-08-08 10:56:44",
+    "reason": ""
+  },
+  {
+    "sentence": "Checked with my team",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9988670349121094,
+    "timestamp": "2025-08-08 10:56:57",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Checked with my team",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9988670349121094,
+    "timestamp": "2025-08-08 13:35:34",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Checked with my team",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9988670349121094,
+    "timestamp": "2025-08-11 12:28:30",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Checked",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9993096590042114,
+    "timestamp": "2025-08-11 12:30:22",
+    "reason": ""
+  },
+  {
+    "sentence": "Revised the documentation",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-11 12:30:41",
+    "reason": "Die Überarbeitung von Dokumentationen ist eine technische Tätigkeit, die zur Softwareentwicklung gehört."
+  },
+  {
+    "sentence": "Daily",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.999477207660675,
+    "timestamp": "2025-08-11 12:32:50",
+    "reason": ""
+  },
+  {
+    "sentence": "Daily",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.999477207660675,
+    "timestamp": "2025-08-12 12:05:17",
+    "reason": ""
+  },
+  {
+    "sentence": "Daily; checked with intern about best practices",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999451220035553,
+    "timestamp": "2025-08-12 12:06:24",
+    "reason": "Arbeit mit Praktikanten"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-12 12:06:42",
+    "reason": "Die Beschreibung ist vage. Es ist unklar, womit die Stunden verbracht wurden und ob die Tätigkeit technisch relevant ist."
+  },
+  {
+    "sentence": "Spent many hours. DevOps [2]. Testing [1]",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9947850108146667,
+    "timestamp": "2025-08-12 12:08:28",
+    "reason": ""
+  },
+  {
+    "sentence": "Spent many hours. DevOps [2]. Testing [1]",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9947850108146667,
+    "timestamp": "2025-08-14 11:49:00",
+    "reason": ""
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:47:54",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die in der Regel akzeptiert wird, da sie direkt mit IT-Arbeit verbunden ist."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:47:55",
+    "reason": "Code review and debugging are technical activities directly related to software development and are therefore accepted."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-14 12:47:55",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-14 12:47:55",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-14 12:47:55",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:47:58",
+    "reason": "The activity involves a meeting with a named individual which is against the guidelines, all names are rejected."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:47:59",
+    "reason": "The activity involves calling a person by name (Maria Rodriguez), which is not accepted based on the guidelines."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-14 12:47:59",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:01",
+    "reason": "The activity describes software development, which falls under accepted technical activities related to IT."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:01",
+    "reason": "Code review and debugging session are technical activities directly related to software development and issue resolution."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-14 12:48:01",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-14 12:48:01",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-14 12:48:01",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-14 12:48:01",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-14 12:48:01",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:02",
+    "reason": "Keine Aktivität angegeben. Es wurde keine Aktivität zum Klassifizieren bereitgestellt, daher ist die Ablehnung die einzig logische Antwort."
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:03",
+    "reason": "Die Aktivität besteht aus einem sehr langen Satz über Softwareentwicklung, der sich ständig wiederholt und keine konkrete Aktion beschreibt."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-14 12:48:03",
+    "reason": ""
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:04",
+    "reason": "Die Aktivität bezieht sich auf Programmierarbeit, was eine technische Tätigkeit im Softwarebereich darstellt und somit akzeptabel ist."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-14 12:48:04",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:05",
+    "reason": "The activity translates to 'Database working with encoding', which is a technical activity related to database management."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:06",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was als eine technische Tätigkeit akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:07",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was als eine technische und akzeptierte Tätigkeit gilt."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:08",
+    "reason": "The activity describes work directly related to software development, a technical activity. This falls under accepted activities."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:09",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die direkt mit der Entwicklung und Verbesserung von Softwareprodukten verbunden ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:10",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, eine technische Tätigkeit, die üblicherweise akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:11",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die in der Regel akzeptiert wird, da sie direkt mit IT-Arbeit verbunden ist."
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:12",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung und -testing, was als eine technische Tätigkeit akzeptiert wird."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-14 12:48:12",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-14 12:48:12",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-14 12:48:12",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:15",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die im Allgemeinen akzeptiert wird, da sie direkt mit IT-Arbeit verbunden ist."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:15",
+    "reason": "The activity involves a meeting with a person ('John'), which is against the rule of not accepting activities with people's names."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-14 12:48:15",
+    "reason": "Ein persönliches Telefongespräch fällt unter keine der akzeptierten technischen Kategorien und wird als administrative Tätigkeit betrachtet."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-14 12:48:15",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-14 12:48:15",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Spent many hours. DevOps [2]. Testing [1]",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9947850108146667,
+    "timestamp": "2025-08-14 12:55:14",
+    "reason": ""
+  },
+  {
+    "sentence": "Spent many hours. DevOps [2]. Testing [1]",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9947850108146667,
+    "timestamp": "2025-08-14 14:06:01",
+    "reason": ""
+  },
+  {
+    "sentence": "Spent many hours. DevOps [2]. Testing [1]",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9947850108146667,
+    "timestamp": "2025-08-18 07:58:46",
+    "reason": ""
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:08:54",
+    "reason": "The activity describes general software development, which is a technical activity and falls under accepted activities."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:08:55",
+    "reason": "Code review and debugging are core technical activities directly related to software development, thus accepted."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 08:08:55",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-18 08:08:55",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-18 08:08:55",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:08:56",
+    "reason": "Das Meeting mit dem Team über ein Projekt deutet auf eine Besprechung technischer Aspekte hin, die im Bereich Softwareentwicklung liegen."
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:08:58",
+    "reason": "The activity includes a person's name ('John Smith'), which is not accepted based on the provided guidelines."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:08:59",
+    "reason": "The activity involves calling a person (Maria Rodriguez), which is against the rule of not accepting people names."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-18 08:08:59",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:01",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was als eine technische Tätigkeit akzeptiert wird."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:01",
+    "reason": "Code review and debugging are essential technical activities in software development, therefore accepted."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 08:09:01",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-18 08:09:01",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-18 08:09:01",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 08:09:01",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-18 08:09:01",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:01",
+    "reason": "Keine Aktivität angegeben."
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:02",
+    "reason": "Die Aktivität besteht aus einem sehr langen Satz über Softwareentwicklung, ohne spezifische technische Details oder Handlungen zu nennen. Sie ist zu vage."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-18 08:09:02",
+    "reason": ""
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:03",
+    "reason": "The activity involves programming, a technical task. The inclusion of symbols suggests code-related work, making it acceptable."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-18 08:09:03",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:04",
+    "reason": "Die Aktivität \"Database работа с кодировкой\" bezieht sich auf Datenbankarbeit mit Kodierung, was eine technische Tätigkeit ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:05",
+    "reason": "The activity describes work on software development, which falls under technical activities and is therefore accepted."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:06",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was als eine technische Tätigkeit akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:06",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit und fällt somit in die Kategorie der akzeptierten Aktivitäten."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:07",
+    "reason": "The activity describes work done on software development, which is a technical activity and therefore accepted."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:08",
+    "reason": "Die Aktivität \"Worked on software development\" bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:09",
+    "reason": "The activity describes work directly related to software development, which falls under accepted technical activities."
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": "Die Aktivität \"Softwareentwicklung und Testing\" ist eine technische Tätigkeit und somit akzeptabel."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": "Software development work involves technical activities directly related to IT, which are generally accepted."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": "The activity involves a meeting with a person. Activities including people names are rejected based on established rules."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": "Ein privates Telefongespräch fällt nicht unter akzeptierte technische oder berufsbezogene Aktivitäten."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-18 08:09:10",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Spent many hours. DevOps [2]. Testing [1]",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9947850108146667,
+    "timestamp": "2025-08-18 08:17:33",
+    "reason": ""
+  },
+  {
+    "sentence": "Spent many hours. DevOps [2]. Testing [1]",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9947850108146667,
+    "timestamp": "2025-08-18 08:17:42",
+    "reason": ""
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:17:51",
+    "reason": "Die Aktivität ist vage. Es ist unklar, womit die Stunden verbracht wurden, daher kann sie nicht als technisch akzeptiert werden."
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:18:00",
+    "reason": "Die Aktivität ist zu vage. Es ist unklar, worauf sich die Stunden beziehen. Es fehlen Informationen für eine korrekte Bewertung."
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:21:20",
+    "reason": "Die Beschreibung ist zu vage. Es ist unklar, womit die Zeit verbracht wurde. Eine genauere Beschreibung ist erforderlich."
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 08:21:20",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 08:21:41",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 08:21:41",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 08:22:19",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 08:22:19",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:42",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was als eine technische Tätigkeit akzeptiert wird."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:43",
+    "reason": "Code review und Debugging sind typische Tätigkeiten im Softwareentwicklungsprozess und somit technisch relevant."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 08:31:43",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-18 08:31:43",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-18 08:31:43",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:44",
+    "reason": "Das Meeting mit dem Team über das Projekt deutet auf eine technische Besprechung hin, was eine akzeptierte Aktivität ist."
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:46",
+    "reason": "The activity includes a person's name ('John Smith'), which violates the rule against including people's names."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:47",
+    "reason": "Die Aktivität beinhaltet den Namen einer Person (Maria Rodriguez), was gemäß den Regeln nicht zulässig ist."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-18 08:31:47",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:49",
+    "reason": "The activity describes work on software development, which is a technical activity and therefore accepted."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:49",
+    "reason": "Code-Review und Debugging sind technische Tätigkeiten, die zur Softwareentwicklung gehören und somit akzeptiert werden."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 08:31:49",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-18 08:31:49",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-18 08:31:49",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 08:31:49",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-18 08:31:49",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:50",
+    "reason": "Keine Aktivität angegeben."
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:51",
+    "reason": "The activity consists of a very long, repetitive sentence lacking specific technical details, making it impossible to classify as accepted."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-18 08:31:51",
+    "reason": ""
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:51",
+    "reason": "The activity describes programming work, which is a technical task and therefore accepted."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-18 08:31:52",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:52",
+    "reason": "Die Aktivität bezieht sich auf die Arbeit mit der Kodierung in einer Datenbank, was eine technische Tätigkeit ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:53",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:53",
+    "reason": "Die Aktivität \"Worked on software development\" bezieht sich auf Softwareentwicklung, was eine akzeptierte technische Tätigkeit ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:54",
+    "reason": "Software development is a technical activity and falls under the accepted activities related to software engineering."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:54",
+    "reason": "The activity involves software development, a technical activity which is commonly accepted according to the guidelines."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:54",
+    "reason": "The activity describes 'software development', which falls under accepted technical activities related to IT work."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:55",
+    "reason": "The activity describes work directly related to software development, a technical activity that aligns with accepted criteria."
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:55",
+    "reason": "Die Aktivität \"Softwareentwicklung und Testing\" bezieht sich direkt auf technische Tätigkeiten im IT-Bereich und ist daher akzeptabel."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-18 08:31:55",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-18 08:31:56",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-18 08:31:56",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:58",
+    "reason": "Software development work is a technical activity directly related to IT, therefore, it's accepted."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:58",
+    "reason": "The activity involves meeting with a person which is not accepted according to the guidelines. People names are forbidden."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:31:58",
+    "reason": "Ein persönliches Telefongespräch ist eine administrative Tätigkeit und nicht direkt mit technischen Aufgaben verbunden."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-18 08:31:58",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-18 08:31:58",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:20",
+    "reason": "The activity directly relates to software development, a technical task commonly accepted."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:21",
+    "reason": "Code review and debugging are core technical activities related to software development and issue resolution."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 08:36:21",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-18 08:36:21",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-18 08:36:21",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:23",
+    "reason": "Die Aktivität enthält den Namen 'John Smith', was gegen die Richtlinie verstößt, keine Personennamen zu akzeptieren."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:24",
+    "reason": "Die Aktivität beinhaltet einen Personennamen (Maria Rodriguez). Aktivitäten, die Personennamen enthalten, werden abgelehnt."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-18 08:36:24",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": "The activity describes work on software development, which is a technical activity and falls under accepted activities."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": "Code review and debugging are technical activities related to software development, therefore, it is accepted."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": "The activity describes programming work, which is a technical task and falls under software development."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-18 08:36:26",
+    "reason": ""
+  },
+  {
+    "sentence": "",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:27",
+    "reason": "Keine Aktivität angegeben."
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:27",
+    "reason": "Die Aktivität \"Database работа с кодировкой\" bezieht sich auf die Arbeit mit der Datenbankcodierung, was eine technische Tätigkeit ist."
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:28",
+    "reason": "The activity consists of a generic sentence repeated many times, lacking specific technical information, therefore it's considered too vague."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:28",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:28",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit und fällt somit in die Kategorie der akzeptierten Aktivitäten."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-18 08:36:29",
+    "reason": ""
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:29",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:30",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine akzeptierte technische Tätigkeit ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:31",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die im Allgemeinen akzeptiert wird, da sie direkt mit IT-Arbeit verbunden ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:32",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:33",
+    "reason": "Die Aktivität \"Softwareentwicklung und Testing\" bezieht sich direkt auf technische Tätigkeiten im IT-Bereich."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-18 08:36:33",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-18 08:36:33",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-18 08:36:33",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:36",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die in der Regel akzeptiert wird, da sie direkt mit IT-Arbeit verbunden ist."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:36",
+    "reason": "The activity includes a person's name ('John'), which violates the rule of strictly no people names being accepted."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:36",
+    "reason": "Ein privates Telefongespräch ist keine technische oder administrative Tätigkeit, die im beruflichen Kontext akzeptiert wird."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-18 08:36:36",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-18 08:36:36",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Software development and testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:36:42",
+    "reason": "Software development and testing are core technical activities directly related to IT work, thus accepted."
+  },
+  {
+    "sentence": "Code review and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9984203577041626,
+    "timestamp": "2025-08-18 08:36:42",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting with management",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999255359172821,
+    "timestamp": "2025-08-18 08:36:42",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Database optimization work",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9990696310997009,
+    "timestamp": "2025-08-18 08:36:42",
+    "reason": ""
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:12",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit und daher akzeptiert. Die angegebene Zeit von 3 Stunden unterstützt dies zusätzlich."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:13",
+    "reason": "Code review and debugging are core technical activities related to software development and maintenance."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 08:40:13",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-18 08:40:13",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-18 08:40:13",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:14",
+    "reason": "Die Aktivität bezieht sich auf ein Meeting mit dem Team bezüglich eines Projekts, was als Teil der Projektentwicklung akzeptabel ist."
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:16",
+    "reason": "The activity involves a meeting with a person (John Smith), which is against the rule of not accepting people's names."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:17",
+    "reason": "Die Aktivität beinhaltet einen Personennamen (Maria Rodriguez), was gegen die Richtlinien verstößt. Aktivitäten mit Personennamen werden abgelehnt."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-18 08:40:17",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:19",
+    "reason": "Die Aktivität beschreibt Softwareentwicklung, was als eine technische Tätigkeit akzeptiert wird."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:19",
+    "reason": "Code Review und Debugging sind technische Tätigkeiten im Softwareentwicklungsprozess und werden daher akzeptiert."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 08:40:19",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-18 08:40:19",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-18 08:40:19",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 08:40:19",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-18 08:40:19",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:20",
+    "reason": "Keine Aktivität angegeben."
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:21",
+    "reason": "The activity is a very long, repetitive sentence and lacks specific details about any actual work done, making it too vague to accept."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-18 08:40:21",
+    "reason": ""
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:22",
+    "reason": "The activity describes programming, a technical task, which falls under accepted activities related to software development."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-18 08:40:22",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:23",
+    "reason": "The activity describes working with database encoding, which is a technical and development-related task."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:24",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, eine technische Tätigkeit, die im Allgemeinen akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:24",
+    "reason": "The activity describes working on software development, which is a technical activity and therefore accepted."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:25",
+    "reason": "Software development is a technical activity and thus is accepted. It falls under general software development."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:26",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:27",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:27",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:28",
+    "reason": "Softwareentwicklung und Testing sind klar technische Aktivitäten, die im Bereich der Softwareentwicklung liegen."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-18 08:40:28",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-18 08:40:28",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-18 08:40:28",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:31",
+    "reason": "Software development work is a technical activity directly related to IT, and is therefore accepted."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:31",
+    "reason": "Enthält den Namen einer Person (John). Aktivitäten mit Personennamen werden abgelehnt, da persönliche oder administrative Aufgaben vermutet werden."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 08:40:31",
+    "reason": "Ein persönliches Telefongespräch ist eine administrative Tätigkeit und nicht direkt mit IT/technischer Arbeit verbunden."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-18 08:40:31",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-18 08:40:31",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 09:49:54",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 09:49:54",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:44",
+    "reason": "The activity describes general software development, which falls under accepted technical activities, according to the guidelines."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:45",
+    "reason": "Code review and debugging are technical activities that directly contribute to software development and issue resolution."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 09:51:45",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-18 09:51:45",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-18 09:51:45",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8192542195320129,
+    "timestamp": "2025-08-18 09:51:45",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:46",
+    "reason": "Das Treffen mit dem Team über das Projekt deutet auf eine technische Besprechung oder Projektplanung hin, was eine akzeptable technische Aktivität ist."
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:47",
+    "reason": "The activity involves meeting with a person (John Smith), which is not accepted according to the guidelines."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:49",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die in der Regel akzeptiert wird, da sie direkt mit IT-Arbeit verbunden ist."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:49",
+    "reason": "Code review and debugging are essential parts of software development, making this a technical and therefore accepted activity."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 09:51:49",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-18 09:51:49",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-18 09:51:49",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 09:51:49",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-18 09:51:49",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:50",
+    "reason": "Die Aktivität besteht aus einem sich wiederholenden Satz, der zu allgemein ist, um als spezifische technische Tätigkeit akzeptiert zu werden."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-18 09:51:50",
+    "reason": ""
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:51",
+    "reason": "The activity involves programming, a technical task, and the use of symbols suggests code-related work, which is accepted."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-18 09:51:51",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:52",
+    "reason": "Die Aktivität \"Database работа с кодировкой\" bezieht sich auf die Arbeit mit Datenbanken und Codierung, was eine technische Tätigkeit ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 09:51:52",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 09:51:52",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 09:51:52",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 09:51:52",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 09:51:52",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 09:51:52",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:53",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung und -testing, was als eine technische Tätigkeit akzeptiert wird."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-18 09:51:53",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-18 09:51:53",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-18 09:51:53",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:56",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die im Allgemeinen akzeptiert wird, da sie direkt mit IT-Arbeit verbunden ist."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:56",
+    "reason": "The activity involves a meeting with a person (John), which violates the rule against including people's names. The context is also vague."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:51:56",
+    "reason": "Persönliche Anrufe sind administrative Tätigkeiten und nicht direkt mit technischen Aufgaben verbunden."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-18 09:51:56",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-18 09:51:56",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 09:52:51",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 09:52:51",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 09:53:05",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 09:53:05",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:53:16",
+    "reason": "Die Aktivität ist zu vage. Es ist unklar, womit die Zeit verbracht wurde, daher kann sie nicht als technische Tätigkeit akzeptiert werden."
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 09:53:16",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 09:53:55",
+    "reason": "The activity involves meeting with a person (John Smith), which is against the rule of not accepting people's names."
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.698798418045044,
+    "timestamp": "2025-08-18 09:55:18",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Name in der Beschreibung erkannt, Namen sind nicht erlaubt: John Smith; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:20",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:21",
+    "reason": "Code review und Debugging sind technische Tätigkeiten, die direkt zur Softwareentwicklung gehören und somit akzeptiert werden."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 10:09:21",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-18 10:09:21",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-18 10:09:22",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8192542195320129,
+    "timestamp": "2025-08-18 10:09:22",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:23",
+    "reason": "Das Treffen mit dem Team über das Projekt deutet auf eine technische Besprechung im Rahmen eines IT-Projekts hin, was akzeptabel ist."
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:24",
+    "reason": "Die Aktivität beinhaltet den Namen einer Person (John Smith), was gemäß den Richtlinien nicht zulässig ist."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:25",
+    "reason": "The activity includes a person's name ('Maria Rodriguez'), which violates the rule against including people's names."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-18 10:09:25",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:27",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die in der Regel akzeptiert wird, da sie direkt zur IT-Arbeit beiträgt."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:27",
+    "reason": "Code review and debugging are technical activities directly related to software development and are therefore accepted."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 10:09:27",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-18 10:09:27",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-18 10:09:27",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:28",
+    "reason": "Die Aktivität ist zu vage. Es ist unklar, womit die Zeit verbracht wurde und ob es sich um eine technische Tätigkeit handelt."
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 10:09:28",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:09:28",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-18 10:09:28",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:29",
+    "reason": "The activity consists of a generic, repetitive sentence and lacks specific details about the actual work done."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-18 10:09:29",
+    "reason": ""
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:29",
+    "reason": "The activity describes programming work, which is a technical activity and falls under software development."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-18 10:09:30",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:30",
+    "reason": "Die Aktivität bezieht sich auf die Arbeit mit Datenbankcodierung, was eine technische Tätigkeit im IT-Bereich ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:09:30",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:09:31",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:09:31",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:09:31",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:09:31",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:09:31",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:32",
+    "reason": "Softwareentwicklung und Testing sind technische Tätigkeiten, die direkt mit der Entwicklung und dem Testen von Software zusammenhängen."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-18 10:09:32",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-18 10:09:32",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-18 10:09:32",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:35",
+    "reason": "Softwareentwicklung ist eine technische Aktivität, die im Allgemeinen akzeptiert wird."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:35",
+    "reason": "Enthält den Namen 'John', was gegen die Richtlinien verstößt, da keine Namen von Personen akzeptiert werden."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:09:35",
+    "reason": "Ein privates Telefongespräch ist keine technische oder berufsbezogene Tätigkeit und wird daher abgelehnt."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-18 10:09:35",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-18 10:09:35",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:30",
+    "reason": "The activity describes work directly related to software development, a technical activity that is generally accepted."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:31",
+    "reason": "Code Review und Debugging sind technische Tätigkeiten, die direkt zur Softwareentwicklung gehören und somit akzeptiert werden."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 10:10:31",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-18 10:10:31",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-18 10:10:31",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8192542195320129,
+    "timestamp": "2025-08-18 10:10:31",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:33",
+    "reason": "The activity includes a person's name ('John Smith'), which violates the rule against including people's names."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:34",
+    "reason": "The activity involves calling a person, 'Maria Rodriguez', which is against the rule of not including people's names."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-18 10:10:34",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:35",
+    "reason": "The activity consists of a very long, repetitive sentence lacking specific details. It does not describe any concrete task or deliverable."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-18 10:10:35",
+    "reason": ""
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit, die in der Regel akzeptiert wird. Die angegebene Zeitdauer unterstützt diese Einstufung."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": "Code Review und Debugging sind technische Tätigkeiten, die direkt zur Softwareentwicklung gehören und somit akzeptiert werden."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": "The activity describes programming work, which is a technical activity and falls under software development."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-18 10:10:36",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:37",
+    "reason": "Die Aktivität \"Database работа с кодировкой\" bezieht sich auf Datenbankarbeit mit Codierung, was eine technische Tätigkeit ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:10:37",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:10:37",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:10:37",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:10:37",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:10:37",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-18 10:10:37",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:38",
+    "reason": "Die Aktivität umfasst Softwareentwicklung und -testing, was direkt mit technischen Aufgaben im IT-Bereich verbunden ist."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-18 10:10:38",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-18 10:10:38",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-18 10:10:38",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:41",
+    "reason": "Software development work is a technical activity directly related to IT, therefore it's accepted."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:41",
+    "reason": "The activity involves a meeting with a person (John), which violates the rule against including people's names. It's ambiguous without context."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-18 10:10:41",
+    "reason": "Ein persönliches Telefongespräch fällt nicht unter die akzeptierten technischen oder IT-bezogenen Tätigkeiten und wird daher abgelehnt."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-18 10:10:41",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-18 10:10:41",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 10:11:03",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-18 10:11:03",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 13:15:51",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874901175498962,
+    "timestamp": "2025-08-18 13:15:51",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 13:51:30",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874901175498962,
+    "timestamp": "2025-08-18 13:51:30",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 13:55:09",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874901175498962,
+    "timestamp": "2025-08-18 13:55:09",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 14:53:07",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874901175498962,
+    "timestamp": "2025-08-18 14:53:07",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-18 15:12:14",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874901175498962,
+    "timestamp": "2025-08-18 15:12:14",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-19 08:00:36",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-19 08:00:36",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-19 09:51:37",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-19 09:51:37",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-19 10:09:48",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-19 10:09:48",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:00",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was als eine technische Tätigkeit akzeptiert wird."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:01",
+    "reason": "Code-Review und Debugging sind typische technische Aktivitäten im Softwareentwicklungsprozess und daher akzeptabel."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-19 10:13:01",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-19 10:13:01",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-19 10:13:01",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8192542195320129,
+    "timestamp": "2025-08-19 10:13:01",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:02",
+    "reason": "Ein Meeting mit dem Team über ein Projekt deutet auf eine technische Besprechung hin, was eine akzeptierte Aktivität ist."
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:03",
+    "reason": "Die Aktivität beinhaltet einen Personennamen ('John Smith'), was gemäß den Richtlinien nicht akzeptiert wird."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:04",
+    "reason": "Die Aktivität beinhaltet einen Personennamen (Maria Rodriguez), was gemäß den Richtlinien nicht akzeptiert wird."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-19 10:13:04",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:06",
+    "reason": "Softwareentwicklung ist eine technische Tätigkeit und daher akzeptabel. Die Angabe der Arbeitszeit ist ausreichend detailliert."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:06",
+    "reason": "Code-Review und Debugging sind technische Tätigkeiten im Softwareentwicklungsprozess und werden akzeptiert."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-19 10:13:06",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-19 10:13:06",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-19 10:13:06",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 10:13:06",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-19 10:13:06",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:07",
+    "reason": "Die Aktivität ist zu vage. Es ist unklar, welche konkreten Aufgaben im Bereich Softwareentwicklung durchgeführt wurden. Eine genauere Beschreibung ist erforderlich."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-19 10:13:07",
+    "reason": ""
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:07",
+    "reason": "Die Aktivität beschreibt Programmierarbeiten, was eine technische Tätigkeit im Softwareentwicklungsbereich ist."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-19 10:13:08",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:08",
+    "reason": "Die Aktivität \"Database работа с кодировкой\" bezieht sich auf die Arbeit mit der Codierung in einer Datenbank, was eine technische Tätigkeit ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 10:13:09",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 10:13:09",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 10:13:09",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 10:13:09",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 10:13:09",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 10:13:09",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Softwareentwicklung und Testing",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:10",
+    "reason": "Bei der Verarbeitung dieser Aktivität ist ein Fehler aufgetreten, und sie konnte nicht analysiert werden."
+  },
+  {
+    "sentence": "Desarrollo de software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994215965270996,
+    "timestamp": "2025-08-19 10:13:10",
+    "reason": ""
+  },
+  {
+    "sentence": "Développement logiciel",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9974426031112671,
+    "timestamp": "2025-08-19 10:13:10",
+    "reason": ""
+  },
+  {
+    "sentence": "Sviluppo software",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9991894364356995,
+    "timestamp": "2025-08-19 10:13:10",
+    "reason": ""
+  },
+  {
+    "sentence": "Software development work",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:13",
+    "reason": "Softwareentwicklung umfasst technische Tätigkeiten wie das Schreiben, Testen und Warten von Software, was akzeptabel ist."
+  },
+  {
+    "sentence": "Meeting with John about requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:13",
+    "reason": "Die Aktivität beinhaltet einen Personennamen ('John'). Aktivitäten mit Personennamen werden abgelehnt."
+  },
+  {
+    "sentence": "Personal phone call",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 10:13:13",
+    "reason": "Ein persönliches Telefongespräch fällt nicht unter akzeptierte technische oder IT-bezogene Tätigkeiten und wird daher abgelehnt."
+  },
+  {
+    "sentence": "Code review session",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9979283809661865,
+    "timestamp": "2025-08-19 10:13:13",
+    "reason": ""
+  },
+  {
+    "sentence": "Administrative meeting",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9937348961830139,
+    "timestamp": "2025-08-19 10:13:13",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Spent many hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9839596152305603,
+    "timestamp": "2025-08-19 12:57:34",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Checked documents",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9874902367591858,
+    "timestamp": "2025-08-19 12:57:34",
+    "reason": "Arbeit mit Dokumenten oder Recherchen, die nicht mit der technischen Arbeit zusammenhängen"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:11",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und daher akzeptiert wird."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:12",
+    "reason": "Code-Review und Debugging sind technische Aktivitäten im Softwareentwicklungsprozess und somit akzeptabel."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-19 13:11:12",
+    "reason": ""
+  },
+  {
+    "sentence": "API integration and testing",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9994021654129028,
+    "timestamp": "2025-08-19 13:11:12",
+    "reason": ""
+  },
+  {
+    "sentence": "Documentation update for user manual",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9988036155700684,
+    "timestamp": "2025-08-19 13:11:12",
+    "reason": ""
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8192542195320129,
+    "timestamp": "2025-08-19 13:11:12",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Meeting with team about project",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:13",
+    "reason": "Ein Treffen mit dem Team über ein Projekt impliziert die Zusammenarbeit und Diskussion technischer Aspekte, was akzeptabel ist."
+  },
+  {
+    "sentence": "Meeting with John Smith about project requirements",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:14",
+    "reason": "Die Aktivität beinhaltet einen Personennamen (John Smith), was gemäß den Richtlinien nicht zulässig ist. Es ist unklar ob es sich um technische Tätigkeit handelt."
+  },
+  {
+    "sentence": "Called Maria Rodriguez for project updates",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:15",
+    "reason": "Die Aktivität beinhaltet den Namen einer Person (Maria Rodriguez), was gemäß den Richtlinien nicht akzeptiert wird."
+  },
+  {
+    "sentence": "Discussed with Peter Johnson the new features",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9966902732849121,
+    "timestamp": "2025-08-19 13:11:15",
+    "reason": "Name in der Beschreibung erkannt, Namen sind nicht erlaubt: Peter Johnson"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:17",
+    "reason": "Die Aktivität bezieht sich auf Softwareentwicklung, was eine technische Tätigkeit ist und somit akzeptiert wird."
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:17",
+    "reason": "Code-Review und Debugging sind typische technische Tätigkeiten im Softwareentwicklungsprozess und daher akzeptiert."
+  },
+  {
+    "sentence": "Database optimization and query tuning",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9981634020805359,
+    "timestamp": "2025-08-19 13:11:17",
+    "reason": ""
+  },
+  {
+    "sentence": "Had lunch with colleagues",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.9994008541107178,
+    "timestamp": "2025-08-19 13:11:17",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Personal phone call with family",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.999405026435852,
+    "timestamp": "2025-08-19 13:11:17",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 13:11:18",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Code review and debugging session",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.8310442566871643,
+    "timestamp": "2025-08-19 13:11:18",
+    "reason": "Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. This is a very long sentence about software development work. ",
+    "answer": "rejected",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:19",
+    "reason": "Die Aktivität besteht aus einem sich wiederholenden, sehr langen Satz über Softwareentwicklung, ohne spezifische technische Details. Es ist unklar und daher abgelehnt."
+  },
+  {
+    "sentence": "Développement logiciel avec caractères spéciaux âêîôû",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9975536465644836,
+    "timestamp": "2025-08-19 13:11:19",
+    "reason": ""
+  },
+  {
+    "sentence": "Programming work with symbols: @#$%^&*()",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:20",
+    "reason": "Die Aktivität beinhaltet Programmierarbeiten, welche als eine technische Tätigkeit im Softwareentwicklungsbereich akzeptiert wird."
+  },
+  {
+    "sentence": "Code review 中文测试",
+    "answer": "accepted",
+    "mode": "BERT",
+    "score": 0.9989455342292786,
+    "timestamp": "2025-08-19 13:11:20",
+    "reason": ""
+  },
+  {
+    "sentence": "Database работа с кодировкой",
+    "answer": "accepted",
+    "mode": "LLM",
+    "score": null,
+    "timestamp": "2025-08-19 13:11:21",
+    "reason": "Die Aktivität \"Database работа с кодировкой\" bezieht sich auf Datenbankarbeit mit Kodierung, was eine technische Tätigkeit ist."
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 13:11:21",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 13:11:21",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 13:11:21",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 13:11:21",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 13:11:21",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  },
+  {
+    "sentence": "Worked on software development for 3 hours",
+    "answer": "rejected",
+    "mode": "BERT",
+    "score": 0.5935671329498291,
+    "timestamp": "2025-08-19 13:11:21",
+    "reason": "Die Tätigkeit ist möglicherweise zu vage oder unklar formuliert. Es könnte auch sein, dass sie keinen Bezug zu technischer Arbeit hat, sondern mit administrativer Arbeit verbunden ist, was häufig vorkommt. Kommunizieren Sie mit der Projektteamleitung, um zu klären, ob dies eine valide Tätigkeit für die Beraterrolle ist.; Bitte überprüfen Sie diese Beschreibung erneut, das System war sich unsicher"
+  }
+]

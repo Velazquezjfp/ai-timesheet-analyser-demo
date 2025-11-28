@@ -1,0 +1,37 @@
+# Dashboard Service Dockerfile
+FROM python:3.12.9-slim
+
+# Set working directory
+WORKDIR /app
+
+# Add src directory to PYTHONPATH
+ENV PYTHONPATH "${PYTHONPATH}:/app/src"
+
+# Install system packages and requirements for Flask dashboard including production server
+RUN apt-get update && apt-get install -y --no-install-recommends curl && rm -rf /var/lib/apt/lists/*
+RUN pip install --no-cache-dir flask gunicorn google-generativeai python-dotenv
+
+# Copy dashboard application
+COPY dashboard/src/ ./src/
+COPY dashboard/templates/ ./templates/
+COPY dashboard/static/ ./static/
+COPY dashboard/gunicorn.conf.py ./gunicorn.conf.py
+
+# Create shared data directory
+RUN mkdir -p shared/data
+
+# Expose dashboard port
+EXPOSE 8001
+
+# Set environment variables
+ENV DATABASE_PATH=/app/shared/data/inference_results.db
+ENV FLASK_APP=src/dashboard.py
+ENV FLASK_ENV=production
+
+# Run Flask application with Gunicorn for production
+# Use Gunicorn in production, fallback to development server for local dev
+CMD if [ "$FLASK_ENV" = "development" ]; then \
+        python src/dashboard.py; \
+    else \
+        gunicorn --config gunicorn.conf.py src.dashboard:app; \
+    fi
